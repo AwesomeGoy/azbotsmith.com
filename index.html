@@ -16,12 +16,25 @@
     .hero { text-align:center; padding:2.5rem 0; width:100%; }
     .scene { width:min(400px, 92vw); height:auto; display:block; margin:0 auto 1rem; }
     /* Hammer swing: one cycle is 1.2 s. The resting style is the mid-swing pose, shown when motion is reduced. */
-    .arm { transform-box: view-box; transform-origin: 122px 134px; transform: rotate(-32deg); animation: swing 1.2s ease-in-out infinite; }
+    .arm { transform-box: view-box; transform-origin: 122px 134px; transform: rotate(-32deg); animation: swing 1.2s cubic-bezier(.4,0,.6,1) infinite; }
+    .body, .tongs-arm { transform-box: view-box; transform-origin: 90px 246px; animation: recoil 1.2s ease-out infinite; }
+    @keyframes recoil {
+      0%, 52%, 70%, 100% { transform: translateY(0) scaleY(1); }
+      55% { transform: translateY(1.5px) scaleY(.985); }
+      62% { transform: translateY(0) scaleY(1); }
+    }
+    .wp-halo, .glow { animation: pulse 1.2s ease-out infinite; }
+    @keyframes pulse {
+      0%, 50%, 100% { opacity:.7; }
+      55% { opacity:1; }
+      75% { opacity:.7; }
+    }
     @keyframes swing {
       0%   { transform: rotate(-6deg); }
-      38%  { transform: rotate(-95deg); animation-timing-function: cubic-bezier(.6,0,.9,.4); }
-      58%  { transform: rotate(0deg); }
-      66%  { transform: rotate(-3deg); }
+      34%  { transform: rotate(-84deg); animation-timing-function: cubic-bezier(.55,.05,.85,.4); }
+      54%  { transform: rotate(1.5deg); }
+      59%  { transform: rotate(-2.5deg); }
+      66%  { transform: rotate(-1deg); }
       100% { transform: rotate(-6deg); }
     }
     .sparks text { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; font-weight:700; fill:#ffb066; filter: drop-shadow(0 0 3px #ff8a3d); transform-box: fill-box; transform-origin: center; opacity:0; animation: spark 1.2s ease-out infinite; }
@@ -54,15 +67,53 @@
         <g transform="translate(150 150) scale(0.62)">
           <path d="M12 60h156L224 72q-30 2-46 14-8 7-8 14 0 8 6 12-16 8-30 8h-4v20h22v18H42v-18h22v-20h-4C44 120 26 108 18 88 14 78 12 68 12 60z" fill="#ff8a3d"/>
         </g>
+        <defs>
+          <linearGradient id="metal" x1="0" y1="0" x2="1" y2="0">
+            <stop offset="0" stop-color="#4e463f"/><stop offset=".4" stop-color="#756a5e"/><stop offset=".8" stop-color="#8d7e6f"/><stop offset="1" stop-color="#a08a74"/>
+          </linearGradient>
+          <linearGradient id="far" x1="0" y1="0" x2="1" y2="0">
+            <stop offset="0" stop-color="#3f3832"/><stop offset="1" stop-color="#5b5148"/>
+          </linearGradient>
+          <linearGradient id="leather" x1="0" y1="0" x2="1" y2="0">
+            <stop offset="0" stop-color="#3a271c"/><stop offset=".6" stop-color="#4d3323"/><stop offset="1" stop-color="#6b4630"/>
+          </linearGradient>
+          <radialGradient id="forge" cx=".5" cy=".5" r=".5">
+            <stop offset="0" stop-color="#ff9a45" stop-opacity=".5"/><stop offset=".45" stop-color="#ff7a2a" stop-opacity=".2"/><stop offset="1" stop-color="#ff7a2a" stop-opacity="0"/>
+          </radialGradient>
+          <radialGradient id="hot" cx=".5" cy=".4" r=".6">
+            <stop offset="0" stop-color="#fff3cf"/><stop offset=".45" stop-color="#ffb04a"/><stop offset="1" stop-color="#ee6418"/>
+          </radialGradient>
+        </defs>
+        <!-- far arm: from the far shoulder, reaching down to the anvil with tongs on the hot workpiece -->
+        <g class="tongs-arm" stroke="#1c1a18" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+          <path d="M80 130q10 26 34 40 24 12 50 12" fill="none" stroke="#1c1a18" stroke-width="18"/>
+          <path d="M80 130q10 26 34 40 24 12 50 12" fill="none" stroke="url(#far)" stroke-width="12"/>
+          <circle cx="112" cy="166" r="6" fill="#5b5148" stroke-width="2.5"/>
+        </g>
+        <g class="body" stroke="#1c1a18" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+          <ellipse class="glow" cx="232" cy="184" rx="120" ry="80" fill="url(#forge)" stroke="none"/>
+          <!-- FAR side: back leg, set behind, foot pointing at the anvil -->
+          <path d="M70 184q-14 14-12 30 1 10-2 20" fill="none" stroke="#1c1a18" stroke-width="20"/>
+          <path d="M70 184q-14 14-12 30 1 10-2 20" fill="none" stroke="url(#far)" stroke-width="14"/>
+          <path d="M40 235h26q13 0 16 7-1 8-12 8H42q-7 0-7-7t5-8z" fill="#554b43"/>
+          <!-- pelvis -->
+          <path d="M58 170h54q7 0 7 10t-7 10H58q-7 0-7-10t7-10z" fill="#4d453e"/>
+          <!-- torso in profile, leaning toward the anvil: rounded back (left), chest (right) -->
+          <path d="M68 112q-20 6-20 32 0 18 4 32h56q12-10 16-28 4-24-12-34-9-4-20-4t-24 2z" fill="url(#metal)"/>
+          <!-- apron on the front of the body, toward the anvil -->
+          <path d="M82 126q22 7 42-2l0 58q-22 6-46 0z" fill="url(#leather)" stroke-width="2.5"/>
+          <path d="M66 120q26 9 58 0" fill="none" stroke="#2e1d14" stroke-width="4"/>
+          <path d="M124 120l6 8" fill="none" stroke="#2e1d14" stroke-width="4"/>
+          <circle cx="100" cy="150" r="4" fill="#ffb066" stroke="none"/>
+          <path d="M114 116q14 12 12 32-1 16-6 26" fill="none" stroke="#ff9a55" stroke-width="2.5" opacity=".6"/>
+          <!-- NEAR side: front leg, knee bent forward toward the anvil, foot planted pointing at it -->
+          <path d="M96 182q-2 14 6 24 8 10 4 28" fill="none" stroke="#1c1a18" stroke-width="25"/>
+          <path d="M96 182q-2 14 6 24 8 10 4 28" fill="none" stroke="#6e6258" stroke-width="19"/>
+          <circle cx="101" cy="206" r="7" fill="#7d7064" stroke-width="2.5"/>
+          <path d="M90 236h34q15 0 17 7 0 7-12 7H92q-8 0-8-7t6-7z" fill="#8a7a6a"/>
+          <path d="M124 238q8 2 11 8" fill="none" stroke="#5a5048" stroke-width="2"/>
+        </g>
         <g stroke="#1c1a18" stroke-width="3" stroke-linejoin="round">
-          <rect x="62" y="196" width="18" height="48" rx="7" fill="#6e6258"/>
-          <rect x="98" y="196" width="18" height="48" rx="7" fill="#6e6258"/>
-          <rect x="54" y="238" width="32" height="12" rx="5" fill="#8a7a6a"/>
-          <rect x="94" y="238" width="32" height="12" rx="5" fill="#8a7a6a"/>
-          <rect x="40" y="128" width="18" height="58" rx="9" fill="#5a5048"/>
-          <rect x="50" y="112" width="80" height="90" rx="18" fill="#7d7064"/>
-          <path d="M60 132h60v58q0 8-8 8H68q-8 0-8-8z" fill="#4a3124" stroke-width="2.5"/>
-          <circle cx="90" cy="156" r="5" fill="#ffb066" stroke="none"/>
           <rect x="80" y="100" width="20" height="16" fill="#5a5048"/>
           <line x1="90" y1="34" x2="90" y2="20" stroke-width="4"/>
           <circle cx="90" cy="16" r="6" fill="#ffb066"/>
@@ -85,6 +136,18 @@
           <!-- fist wrapped around the butt end of the handle -->
           <circle cx="152" cy="136" r="13" fill="#8a7a6a"/>
           <path d="M146 126q7 4 6 11" fill="none" stroke="#5a5048" stroke-width="2.5" stroke-linecap="round"/>
+        </g>
+        <!-- hot workpiece on the anvil face, under the hammer; its left end shows beside the hammer head -->
+        <g class="workpiece" stroke="#7a2e08" stroke-width="1.5">
+          <ellipse class="wp-halo" cx="232" cy="182" rx="44" ry="18" fill="url(#forge)" stroke="none"/>
+          <rect x="204" y="176" width="56" height="11" rx="3" fill="url(#hot)"/>
+        </g>
+        <!-- tongs gripping the left end of the workpiece -->
+        <g class="tongs" stroke="#1c1a18" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">
+          <path d="M166 178q14-3 30-4l12 1q3 1 3 3l-16-1q-14 1-27 4z" fill="#3a342e"/>
+          <path d="M166 186q14 3 30 4l12-1q3-1 3-3l-16 1q-14-1-27-4z" fill="#3a342e"/>
+          <circle cx="165" cy="182" r="8.5" fill="#5b5148" stroke-width="2.5"/>
+          <path d="M161 177q4 5 0 10" fill="none" stroke="#3f3832" stroke-width="2"/>
         </g>
         <g class="sparks">
           <text class="s1" x="258" y="180" font-size="34">1</text>
