@@ -19,16 +19,16 @@
     .arm { transform-box: view-box; transform-origin: 122px 134px; transform: rotate(-32deg); animation: swing 1.2s ease-in-out infinite; }
     @keyframes swing {
       0%   { transform: rotate(-6deg); }
-      38%  { transform: rotate(-62deg); animation-timing-function: cubic-bezier(.6,0,.9,.4); }
+      38%  { transform: rotate(-95deg); animation-timing-function: cubic-bezier(.6,0,.9,.4); }
       58%  { transform: rotate(0deg); }
       66%  { transform: rotate(-3deg); }
       100% { transform: rotate(-6deg); }
     }
-    .sparks > * { transform-box: fill-box; transform-origin: center; opacity:.8; animation: spark 1.2s ease-out infinite; }
+    .sparks text { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; font-weight:700; fill:#ffb066; filter: drop-shadow(0 0 3px #ff8a3d); transform-box: fill-box; transform-origin: center; opacity:0; animation: spark 1.2s ease-out infinite; }
     @keyframes spark {
-      0%, 56% { opacity:0; transform: scale(.4); }
-      62%     { opacity:.9; transform: scale(1); }
-      86%     { opacity:0; transform: scale(.8) translate(4px,-12px); }
+      0%, 56% { opacity:0; transform: translate(0, 4px) scale(.5); }
+      62%     { opacity:1; transform: translate(0, 0) scale(1); }
+      88%     { opacity:0; transform: translate(2px, -26px) scale(1); }
       100%    { opacity:0; }
     }
     .sparks .s2 { animation-delay:.04s; }
@@ -75,18 +75,22 @@
           <rect x="126" y="58" width="10" height="18" rx="4" fill="#5a5048"/>
         </g>
         <g class="arm" stroke="#1c1a18" stroke-width="3" stroke-linejoin="round">
-          <rect x="112" y="124" width="86" height="20" rx="10" fill="#7d7064"/>
-          <rect x="190" y="128" width="9" height="62" rx="4" fill="#b07a45"/>
-          <rect x="168" y="164" width="54" height="28" rx="6" fill="#9a8c7c"/>
-          <rect x="168" y="164" width="12" height="28" rx="4" fill="#7d7064"/>
-          <circle cx="198" cy="134" r="10" fill="#8a7a6a"/>
+          <!-- hammer handle: runs straight out from the shoulder, in line with the forearm, through the fist to the head -->
+          <rect x="146" y="131" width="86" height="10" rx="5" fill="#b07a45"/>
+          <!-- hammer head: crosswise (upright) at the far end of the handle; its bottom face strikes the anvil -->
+          <rect x="222" y="132" width="28" height="55" rx="5" fill="#9a8c7c"/>
+          <rect x="222" y="171" width="28" height="16" rx="4" fill="#7d7064"/>
+          <!-- forearm -->
+          <rect x="106" y="126" width="50" height="20" rx="10" fill="#7d7064"/>
+          <!-- fist wrapped around the butt end of the handle -->
+          <circle cx="152" cy="136" r="13" fill="#8a7a6a"/>
+          <path d="M146 126q7 4 6 11" fill="none" stroke="#5a5048" stroke-width="2.5" stroke-linecap="round"/>
         </g>
-        <g class="sparks" fill="#ffb066" transform="translate(-34 6)">
-          <path class="s1" d="M236 168l3 7 7 3-7 3-3 7-3-7-7-3 7-3z"/>
-          <path class="s2" d="M262 150l2.5 6 6 2.5-6 2.5-2.5 6-2.5-6-6-2.5 6-2.5z"/>
-          <path class="s3" d="M214 146l2 5 5 2-5 2-2 5-2-5-5-2 5-2z"/>
-          <circle class="s4" cx="250" cy="140" r="3"/>
-          <circle class="s5" cx="222" cy="160" r="2.5"/>
+        <g class="sparks">
+          <text class="s1" x="258" y="180" font-size="34">1</text>
+          <text class="s2" x="284" y="184" font-size="34">0</text>
+          <text class="s3" x="186" y="180" font-size="30">0</text>
+          <text class="s4" x="312" y="176" font-size="30">1</text>
         </g>
       </svg>
       <h1><span class="ember">AZ</span> Botsmith</h1>
