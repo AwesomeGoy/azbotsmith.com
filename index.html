@@ -13,8 +13,26 @@
     body { background:var(--bg); color:var(--text); font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; line-height:1.6; min-height:100vh; display:flex; flex-direction:column; }
     .wrap { width:100%; max-width:44rem; margin:0 auto; padding:0 1.25rem; }
     main { flex:1; display:flex; align-items:center; }
-    .hero { text-align:center; padding:3rem 0; width:100%; }
-    .anvil { width:min(220px, 70vw); height:auto; display:block; margin:0 auto 1.5rem; }
+    .hero { text-align:center; padding:2.5rem 0; width:100%; }
+    .scene { width:min(400px, 92vw); height:auto; display:block; margin:0 auto 1rem; }
+    /* Hammer swing: one cycle is 1.2 s. The resting style is the mid-swing pose, shown when motion is reduced. */
+    .arm { transform-box: view-box; transform-origin: 122px 134px; transform: rotate(-32deg); animation: swing 1.2s ease-in-out infinite; }
+    @keyframes swing {
+      0%   { transform: rotate(-6deg); }
+      38%  { transform: rotate(-62deg); animation-timing-function: cubic-bezier(.6,0,.9,.4); }
+      58%  { transform: rotate(0deg); }
+      66%  { transform: rotate(-3deg); }
+      100% { transform: rotate(-6deg); }
+    }
+    .sparks > * { transform-box: fill-box; transform-origin: center; opacity:.8; animation: spark 1.2s ease-out infinite; }
+    @keyframes spark {
+      0%, 56% { opacity:0; transform: scale(.4); }
+      62%     { opacity:.9; transform: scale(1); }
+      86%     { opacity:0; transform: scale(.8) translate(4px,-12px); }
+      100%    { opacity:0; }
+    }
+    .sparks .s2 { animation-delay:.04s; }
+    .sparks .s3 { animation-delay:.02s; }
     h1 { font-size: clamp(2.4rem, 9vw, 4.2rem); line-height:1.1; margin:0 0 .75rem; letter-spacing:.02em; font-weight:800; }
     h1 .ember { color:var(--ember); }
     .tagline { font-size: clamp(1.15rem, 4.2vw, 1.6rem); color:var(--muted); margin:0 0 2rem; }
@@ -24,20 +42,53 @@
     a:hover { color:var(--ember); }
     a:focus-visible { outline:3px solid var(--spark); outline-offset:4px; border-radius:3px; }
     footer { border-top:1px solid var(--line); color:var(--muted); text-align:center; padding:1.25rem 0; font-size:.95rem; }
-    @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation:none !important; transition:none !important; scroll-behavior:auto !important; } }
+    @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation:none !important; transition:none !important; scroll-behavior:auto !important; } .sparks > * { opacity:0; } }
   </style>
 </head>
 <body>
   <main class="wrap">
     <div class="hero">
-      <svg class="anvil" viewBox="0 0 240 170" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
-      <g fill="#ffb066">
-        <path d="M172 14l4 10 10 4-10 4-4 10-4-10-10-4 10-4z"/>
-        <path d="M204 40l2.5 6 6 2.5-6 2.5-2.5 6-2.5-6-6-2.5 6-2.5z"/>
-        <path d="M150 46l2 5 5 2-5 2-2 5-2-5-5-2 5-2z"/>
-      </g>
-      <path d="M12 60h156L224 72q-30 2-46 14-8 7-8 14 0 8 6 12-16 8-30 8h-4v20h22v18H42v-18h22v-20h-4C44 120 26 108 18 88 14 78 12 68 12 60z" fill="#ff8a3d"/>
-          </svg>
+      <svg class="scene" viewBox="0 0 400 270" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+        <ellipse cx="205" cy="252" rx="175" ry="9" fill="#262220"/>
+        <rect x="180" y="240" width="56" height="12" rx="3" fill="#3a2c22"/>
+        <g transform="translate(150 150) scale(0.62)">
+          <path d="M12 60h156L224 72q-30 2-46 14-8 7-8 14 0 8 6 12-16 8-30 8h-4v20h22v18H42v-18h22v-20h-4C44 120 26 108 18 88 14 78 12 68 12 60z" fill="#ff8a3d"/>
+        </g>
+        <g stroke="#1c1a18" stroke-width="3" stroke-linejoin="round">
+          <rect x="62" y="196" width="18" height="48" rx="7" fill="#6e6258"/>
+          <rect x="98" y="196" width="18" height="48" rx="7" fill="#6e6258"/>
+          <rect x="54" y="238" width="32" height="12" rx="5" fill="#8a7a6a"/>
+          <rect x="94" y="238" width="32" height="12" rx="5" fill="#8a7a6a"/>
+          <rect x="40" y="128" width="18" height="58" rx="9" fill="#5a5048"/>
+          <rect x="50" y="112" width="80" height="90" rx="18" fill="#7d7064"/>
+          <path d="M60 132h60v58q0 8-8 8H68q-8 0-8-8z" fill="#4a3124" stroke-width="2.5"/>
+          <circle cx="90" cy="156" r="5" fill="#ffb066" stroke="none"/>
+          <rect x="80" y="100" width="20" height="16" fill="#5a5048"/>
+          <line x1="90" y1="34" x2="90" y2="20" stroke-width="4"/>
+          <circle cx="90" cy="16" r="6" fill="#ffb066"/>
+          <rect x="52" y="32" width="76" height="70" rx="20" fill="#8a7a6a"/>
+          <rect x="64" y="50" width="54" height="32" rx="12" fill="#1c1a18" stroke="none"/>
+          <circle cx="80" cy="66" r="7" fill="#ffb066" stroke="none"/>
+          <circle cx="102" cy="66" r="7" fill="#ffb066" stroke="none"/>
+          <path d="M82 92q9 6 18 0" fill="none" stroke="#ffb066" stroke-width="3.5" stroke-linecap="round"/>
+          <rect x="44" y="58" width="10" height="18" rx="4" fill="#5a5048"/>
+          <rect x="126" y="58" width="10" height="18" rx="4" fill="#5a5048"/>
+        </g>
+        <g class="arm" stroke="#1c1a18" stroke-width="3" stroke-linejoin="round">
+          <rect x="112" y="124" width="86" height="20" rx="10" fill="#7d7064"/>
+          <rect x="190" y="128" width="9" height="44" rx="4" fill="#b07a45"/>
+          <rect x="168" y="164" width="54" height="28" rx="6" fill="#9a8c7c"/>
+          <rect x="168" y="164" width="12" height="28" rx="4" fill="#7d7064"/>
+          <circle cx="198" cy="134" r="10" fill="#8a7a6a"/>
+        </g>
+        <g class="sparks" fill="#ffb066" transform="translate(-34 6)">
+          <path class="s1" d="M236 168l3 7 7 3-7 3-3 7-3-7-7-3 7-3z"/>
+          <path class="s2" d="M262 150l2.5 6 6 2.5-6 2.5-2.5 6-2.5-6-6-2.5 6-2.5z"/>
+          <path class="s3" d="M214 146l2 5 5 2-5 2-2 5-2-5-5-2 5-2z"/>
+          <circle class="s4" cx="250" cy="140" r="3"/>
+          <circle class="s5" cx="222" cy="160" r="2.5"/>
+        </g>
+      </svg>
       <h1><span class="ember">AZ</span> Botsmith</h1>
       <p class="tagline">AI setup and accessible websites, forged in Mesa, Arizona.</p>
       <p class="soon">Coming soon</p>
