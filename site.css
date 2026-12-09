@@ -128,3 +128,16 @@ tbody th { width:34%; font-weight:700; }
 .sparks .s2 { animation-delay:.04s; }
 .sparks .s3 { animation-delay:.02s; }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation:none !important; transition:none !important; scroll-behavior:auto !important; } .sparks > * { opacity:0; } }
+
+/* prices */
+.prices { margin-top:.75rem; }
+.prices-title { margin:0 0 .35rem; }
+.price-list { list-style:none; margin:0 0 .5rem; padding:0; }
+.price-list li { margin:0 0 .6rem; }
+.plabel { font-weight:700; margin-right:.25rem; }
+del { color:var(--muted); text-decoration:line-through; text-decoration-thickness:2px; text-decoration-color:var(--ember); margin-right:.35rem; }
+ins { text-decoration:none; color:var(--spark); font-weight:800; font-size:1.15em; }
+.pnote { display:block; color:var(--muted); font-size:.98rem; }
+.price-amt { margin:0; color:var(--spark); font-weight:800; font-size:1.15rem; }
+.referral { margin:.75rem 0 0; padding-top:.75rem; border-top:1px dashed var(--line); }
+.referral strong { color:var(--spark); }
