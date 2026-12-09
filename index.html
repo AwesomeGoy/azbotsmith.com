@@ -3,65 +3,45 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>AZ Botsmith | Coming Soon</title>
-  <meta name="description" content="AZ Botsmith: AI setup and accessible websites, forged in Mesa, Arizona. Coming soon. Contact hello@azbotsmith.com.">
+  <title>AZ Botsmith | AI help and accessible websites for Mesa restaurants</title>
+  <meta name="description" content="AZ Botsmith sets up AI phone, review and follow-up help for Mesa restaurants, in person, and makes your website and menus easy for every guest to read.">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%231c1a18'/%3E%3Cpath d='M8 24h30c0 8-4 12-10 13v7h10v8H16v-8h8v-7c-7-1-12-6-16-13z' fill='%23ff8a3d'/%3E%3Cpath d='M50 8l2.5 6.5L59 17l-6.5 2.5L50 26l-2.5-6.5L41 17l6.5-2.5z' fill='%23ffb066'/%3E%3C/svg%3E">
-  <style>
-    :root { --bg:#1c1a18; --surface:#262220; --text:#f3ece2; --muted:#e8ddd0; --ember:#ff8a3d; --spark:#ffb066; --line:#4a3a2e; }
-    * { box-sizing: border-box; }
-    html, body { margin:0; padding:0; }
-    body { background:var(--bg); color:var(--text); font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; line-height:1.6; min-height:100vh; display:flex; flex-direction:column; }
-    .wrap { width:100%; max-width:44rem; margin:0 auto; padding:0 1.25rem; }
-    main { flex:1; display:flex; align-items:center; }
-    .hero { text-align:center; padding:2.5rem 0; width:100%; }
-    .scene { width:min(400px, 92vw); height:auto; display:block; margin:0 auto 1rem; }
-    /* Hammer swing: one cycle is 1.2 s. The resting style is the mid-swing pose, shown when motion is reduced. */
-    .arm { transform-box: view-box; transform-origin: 122px 134px; transform: rotate(-32deg); animation: swing 1.2s cubic-bezier(.4,0,.6,1) infinite; }
-    .body, .tongs-arm { transform-box: view-box; transform-origin: 90px 246px; animation: recoil 1.2s ease-out infinite; }
-    @keyframes recoil {
-      0%, 52%, 70%, 100% { transform: translateY(0) scaleY(1); }
-      55% { transform: translateY(1.5px) scaleY(.985); }
-      62% { transform: translateY(0) scaleY(1); }
-    }
-    .wp-halo, .glow { animation: pulse 1.2s ease-out infinite; }
-    @keyframes pulse {
-      0%, 50%, 100% { opacity:.7; }
-      55% { opacity:1; }
-      75% { opacity:.7; }
-    }
-    @keyframes swing {
-      0%   { transform: rotate(-6deg); }
-      34%  { transform: rotate(-84deg); animation-timing-function: cubic-bezier(.55,.05,.85,.4); }
-      54%  { transform: rotate(1.5deg); }
-      59%  { transform: rotate(-2.5deg); }
-      66%  { transform: rotate(-1deg); }
-      100% { transform: rotate(-6deg); }
-    }
-    .sparks text { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; font-weight:700; fill:#ffb066; filter: drop-shadow(0 0 3px #ff8a3d); transform-box: fill-box; transform-origin: center; opacity:0; animation: spark 1.2s ease-out infinite; }
-    @keyframes spark {
-      0%, 56% { opacity:0; transform: translate(0, 4px) scale(.5); }
-      62%     { opacity:1; transform: translate(0, 0) scale(1); }
-      88%     { opacity:0; transform: translate(2px, -26px) scale(1); }
-      100%    { opacity:0; }
-    }
-    .sparks .s2 { animation-delay:.04s; }
-    .sparks .s3 { animation-delay:.02s; }
-    h1 { font-size: clamp(2.4rem, 9vw, 4.2rem); line-height:1.1; margin:0 0 .75rem; letter-spacing:.02em; font-weight:800; }
-    h1 .ember { color:var(--ember); }
-    .tagline { font-size: clamp(1.15rem, 4.2vw, 1.6rem); color:var(--muted); margin:0 0 2rem; }
-    .soon { display:inline-block; margin:0 0 2rem; padding:.35rem 1.1rem; border:2px solid var(--ember); border-radius:999px; color:var(--spark); font-weight:700; letter-spacing:.12em; text-transform:uppercase; font-size:1rem; }
-    .contact { font-size:1.15rem; margin:0; }
-    a { color:var(--spark); text-decoration:underline; text-underline-offset:.2em; text-decoration-thickness:2px; overflow-wrap:anywhere; }
-    a:hover { color:var(--ember); }
-    a:focus-visible { outline:3px solid var(--spark); outline-offset:4px; border-radius:3px; }
-    footer { border-top:1px solid var(--line); color:var(--muted); text-align:center; padding:1.25rem 0; font-size:.95rem; }
-    @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation:none !important; transition:none !important; scroll-behavior:auto !important; } .sparks > * { opacity:0; } }
-  </style>
+  <link rel="stylesheet" href="site.css">
 </head>
 <body>
-  <main class="wrap">
-    <div class="hero">
-      <svg class="scene" viewBox="0 0 400 270" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+  <a class="skip" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><rect width="64" height="64" rx="12" fill="#262220"/><path d="M8 24h30c0 8-4 12-10 13v7h10v8H16v-8h8v-7c-7-1-12-6-16-13z" fill="#ff8a3d"/><path d="M50 8l2.5 6.5L59 17l-6.5 2.5L50 26l-2.5-6.5L41 17l6.5-2.5z" fill="#ffb066"/></svg><span><span class="ember">AZ</span> Botsmith</span></a>
+      <nav aria-label="Main">
+        <ul class="nav-desktop">
+          <li><a href="index.html" aria-current="page">Home</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="sample-report.html">Sample report</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+          <li><a href="accessibility.html">Accessibility</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <details class="nav-mobile">
+          <summary>Menu</summary>
+          <ul>
+          <li><a href="index.html" aria-current="page">Home</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="sample-report.html">Sample report</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+          <li><a href="accessibility.html">Accessibility</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </details>
+      </nav>
+    </div>
+  </header>
+  <main id="main" tabindex="-1">
+    <div class="wrap">
+      <div class="hero">
+        <svg class="scene" viewBox="0 0 400 270" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
         <ellipse cx="205" cy="252" rx="175" ry="9" fill="#262220"/>
         <rect x="180" y="240" width="56" height="12" rx="3" fill="#3a2c22"/>
         <g transform="translate(150 150) scale(0.62)">
@@ -156,14 +136,78 @@
           <text class="s4" x="312" y="176" font-size="30">1</text>
         </g>
       </svg>
-      <h1><span class="ember">AZ</span> Botsmith</h1>
-      <p class="tagline">AI setup and accessible websites, forged in Mesa, Arizona.</p>
-      <p class="soon">Coming soon</p>
-      <p class="contact">Questions? Email <a href="mailto:hello@azbotsmith.com">hello@azbotsmith.com</a></p>
+        <h1><span class="ember">AZ</span> Botsmith</h1>
+        <p class="lede">AI help and accessible websites for Mesa restaurants, set up in person.</p>
+        <div class="cta-row"><a class="btn" href="mailto:hello@azbotsmith.com?subject=Walk-through%20request">Email to book a walk&#8209;through</a><a class="btn alt" href="services.html#restaurants">See the restaurant package</a></div>
+      </div>
     </div>
+    <section class="band" aria-labelledby="busy">
+      <div class="wrap narrow">
+        <h2 id="busy">Busy service? We help.</h2>
+        <p>AZ Botsmith sets up an AI helper that answers phone and text questions when your host stand is slammed, and catches reservation and private-event requests so they reach your manager. It drafts polite replies to reviews and thank-you notes after big parties. <strong>You approve everything before it goes out</strong>, and allergy questions always go to a person.</p>
+        <p>We also check your website and menus for accessibility problems and turn picture-only menus into real text that every guest, and every screen reader, can read. Then we re-check each month and send you a short note on what changed.</p>
+        <p><strong>We&rsquo;re local, and we come to you.</strong></p>
+      </div>
+    </section>
+    <section aria-labelledby="package">
+      <div class="wrap">
+        <p class="eyebrow">Our lead offer</p>
+        <h2 id="package">The Mesa Restaurant Package</h2>
+        <p class="lede">For independent, upscale sit-down restaurants that live on reservations, parties, private events and reviews.</p>
+        <div class="grid three">
+          <div class="card">
+            <h3>Answer and capture</h3>
+            <p>AI phone and text answering for hours and menu questions, plus one clean path for large-party and private-event requests that reaches your manager.</p>
+          </div>
+          <div class="card">
+            <h3>Reviews and follow-ups</h3>
+            <p>Draft replies to Google, OpenTable and Yelp reviews, and thank-you or come-back messages after events. You read and approve every one.</p>
+          </div>
+          <div class="card">
+            <h3>Accessible site and menus</h3>
+            <p>An accessibility check of your website, real-text menus and wine lists instead of image-only PDFs, and a monthly re-check.</p>
+          </div>
+        </div>
+        <p style="margin-top:1.25rem"><a href="services.html#restaurants">See everything in the restaurant package</a></p>
+      </div>
+    </section>
+    <section class="band" aria-labelledby="how">
+      <div class="wrap">
+        <h2 id="how">How it works</h2>
+        <ol class="steps">
+          <li><strong>Walk-through</strong> We visit and talk with the owner or general manager about how calls, events and reviews work today.</li>
+          <li><strong>Setup</strong> We set things up in person, in your own accounts, over a few visits we agree with you.</li>
+          <li><strong>Staff run-through</strong> A short session so your team knows what the AI does, what it passes to a person, and how to approve drafts.</li>
+          <li><strong>Monthly check</strong> We re-scan your site each month and when your menu changes, then send a short note on what changed.</li>
+        </ol>
+      </div>
+    </section>
+    <section aria-labelledby="control">
+      <div class="wrap narrow">
+        <div class="callout">
+          <h2 id="control">You stay in charge</h2>
+          <ul class="tidy">
+            <li>Nothing posts or sends until you approve it.</li>
+            <li>Allergy questions always go to a person, never to the AI.</li>
+            <li>Tools are set up in your name and on your card, so your data stays with you.</li>
+          </ul>
+        </div>
+        <p style="margin-top:1.5rem">Run a different kind of business? We also set up AI and check websites for <a href="services.html#other">other Mesa small businesses</a>.</p>
+      </div>
+    </section>
+    <section class="band" aria-labelledby="start">
+      <div class="wrap narrow" style="text-align:center">
+        <h2 id="start">Ready for a walk-through?</h2>
+        <p>Send us a short email and we&rsquo;ll set up a time to talk.</p>
+        <div class="cta-row"><a class="btn" href="mailto:hello@azbotsmith.com?subject=Walk-through%20request">Email to book a walk&#8209;through</a></div>
+      </div>
+    </section>
   </main>
-  <footer>
-    <div class="wrap">&copy; 2026 AZ Botsmith</div>
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>&copy; 2026 AZ Botsmith</p>
+      <p><a href="accessibility.html">Accessibility statement</a> &middot; <a href="contact.html">Contact</a></p>
+    </div>
   </footer>
 </body>
 </html>

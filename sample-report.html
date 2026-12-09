@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sample accessibility report | AZ Botsmith</title>
+  <meta name="description" content="An anonymized sample of the accessibility check AZ Botsmith does for restaurants: what we found, what we suggest, and a goal, not a promise.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%231c1a18'/%3E%3Cpath d='M8 24h30c0 8-4 12-10 13v7h10v8H16v-8h8v-7c-7-1-12-6-16-13z' fill='%23ff8a3d'/%3E%3Cpath d='M50 8l2.5 6.5L59 17l-6.5 2.5L50 26l-2.5-6.5L41 17l6.5-2.5z' fill='%23ffb066'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="site.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><rect width="64" height="64" rx="12" fill="#262220"/><path d="M8 24h30c0 8-4 12-10 13v7h10v8H16v-8h8v-7c-7-1-12-6-16-13z" fill="#ff8a3d"/><path d="M50 8l2.5 6.5L59 17l-6.5 2.5L50 26l-2.5-6.5L41 17l6.5-2.5z" fill="#ffb066"/></svg><span><span class="ember">AZ</span> Botsmith</span></a>
+      <nav aria-label="Main">
+        <ul class="nav-desktop">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="sample-report.html" aria-current="page">Sample report</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+          <li><a href="accessibility.html">Accessibility</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <details class="nav-mobile">
+          <summary>Menu</summary>
+          <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="sample-report.html" aria-current="page">Sample report</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+          <li><a href="accessibility.html">Accessibility</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </details>
+      </nav>
+    </div>
+  </header>
+  <main id="main" tabindex="-1">
+    <div class="wrap narrow page-head">
+      <h1>Sample accessibility report</h1>
+      <p class="lede">This is what you get from an accessibility check: a plain-language list of what we found, what we suggest, and what we&rsquo;re aiming for.</p>
+      <div class="callout"><p><strong>Anonymized sample.</strong> It is based on a public-site check of an upscale Mesa steakhouse. We&rsquo;ve left out the name, address, phone number and web addresses, and simplified some details.</p></div>
+    </div>
+    <section aria-labelledby="before">
+      <div class="wrap narrow">
+        <h2 id="before">Before: what we found</h2>
+        <table>
+          <caption>Sample findings for a Mesa steakhouse website</caption>
+          <thead><tr><th scope="col">Check</th><th scope="col">What we found</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Automated scan of the home page (WCAG 2.1 AA)</th><td>No critical errors. 2 serious ones: two pieces of plain text carry a label that screen readers may ignore or misread.</td></tr>
+            <tr><th scope="row">Same error on other pages</th><td>Also found on the private events and contact pages. The reservations and dinner menu pages came back clean.</td></tr>
+            <tr><th scope="row">Reservations</th><td>&ldquo;Book a table&rdquo; hands off to a booking service. Parties of 8 or more have to phone.</td></tr>
+            <tr><th scope="row">Private events</th><td>The spaces and their sizes are described, but the only way to ask about an event is a phone call.</td></tr>
+            <tr><th scope="row">Menus</th><td>Dinner and bar menus are real text (good). The menu hub page is mostly images, and there is no wine list page.</td></tr>
+            <tr><th scope="row">Hours and contact</th><td>Clear, with a tap-to-call link. A few &ldquo;coming soon&rdquo; lines are out of date.</td></tr>
+            <tr><th scope="row">On a phone</th><td>Fits a small screen with no sideways scrolling.</td></tr>
+            <tr><th scope="row">After hours</th><td>No chat or after-hours answering. Phone only.</td></tr>
+          </tbody>
+        </table>
+        <p>Automated tools catch only part of accessibility. A manual keyboard and screen-reader pass would still be needed.</p>
+      </div>
+    </section>
+    <section class="band" aria-labelledby="after">
+      <div class="wrap narrow">
+        <h2 id="after">After: what we would suggest</h2>
+        <p>These are proposals. Nothing is changed until you agree.</p>
+        <ol class="tidy">
+          <li><strong>Fix the labelling error</strong> (about 30 minutes, 3 pages). Remove the label from the plain-text elements, or use real headings. Re-scan to confirm.</li>
+          <li><strong>Add an event and large-party inquiry path.</strong> A short form (date, headcount, occasion, budget, contact), plus an after-hours AI text or phone helper that takes the same details and emails the events manager. Staff approve all replies.</li>
+          <li><strong>Publish the wine list and bar menu as real text,</strong> not an image or untagged PDF, with one source so seasonal changes update everywhere.</li>
+          <li><strong>Tidy the upkeep.</strong> Update the &ldquo;coming soon&rdquo; lines, and add a monthly check that hours, happy hour and brunch text match reality.</li>
+          <li><strong>Draft review replies</strong> for the owner to approve. Every review counts for a newer restaurant.</li>
+          <li><strong>Monitor monthly.</strong> Re-run the same scan each month and after each menu change, with a one-paragraph change note.</li>
+        </ol>
+      </div>
+    </section>
+    <section aria-labelledby="goal">
+      <div class="wrap narrow">
+        <h2 id="goal">Expected result: a goal, not a promise</h2>
+        <p>Zero serious automated errors on the pages checked, a way to ask about events without calling during service, and menus and wine list readable as text.</p>
+        <p>This report is a starting point, not a compliance certificate. We can&rsquo;t promise any legal outcome.</p>
+        <div class="cta-row"><a class="btn" href="mailto:hello@azbotsmith.com?subject=Accessibility%20check%20request">Email us to ask for a check of your site</a><a class="btn alt" href="services.html">Back to services</a></div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>&copy; 2026 AZ Botsmith</p>
+      <p><a href="accessibility.html">Accessibility statement</a> &middot; <a href="contact.html">Contact</a></p>
+    </div>
+  </footer>
+</body>
+</html>
