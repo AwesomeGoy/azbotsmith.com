@@ -68,6 +68,7 @@
     a:hover { color:var(--ember); }
     a:focus-visible { outline:3px solid var(--spark); outline-offset:4px; border-radius:3px; }
     footer { border-top:1px solid var(--line); color:var(--muted); text-align:center; padding:1.25rem 0; font-size:.95rem; }
+    footer .recent { display:inline-block; margin-top:.35rem; }
     @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation:none !important; transition:none !important; scroll-behavior:auto !important; } .sparks > * { opacity:0; } }
   </style>
 </head>
@@ -176,7 +177,9 @@
     </div>
   </main>
   <footer>
-    <div class="wrap">&copy; 2026 AZ Botsmith</div>
+    <div class="wrap">&copy; 2026 AZ Botsmith<br>
+      <span class="recent">Recent work: <a href="https://dangerousmunitionsnearme.com">Dangerous Munitions Near Me</a> is a free map Donovan built that shows former military and defense sites, and what public records say about them.</span>
+    </div>
   </footer>
 </body>
 </html>
