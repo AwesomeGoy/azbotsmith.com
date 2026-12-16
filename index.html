@@ -3,79 +3,58 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>AZ Botsmith | Coming Soon</title>
-  <meta name="description" content="AZ Botsmith: AI setup and accessible websites, forged in Mesa, Arizona. Coming soon. Contact hello@azbotsmith.com.">
+  <title>AZ Botsmith | AI help and accessible websites for East Valley restaurants</title>
+  <meta name="description" content="AZ Botsmith sets up AI phone, review and follow-up help for East Valley restaurants, in person, and makes your website and menus easy for every guest to read.">
   <link rel="icon" href="/favicon.ico" sizes="48x48">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32">
   <link rel="icon" href="/icon-192.png" type="image/png" sizes="192x192">
   <meta property="og:title" content="AZ Botsmith">
-  <meta property="og:description" content="AI setup and website accessibility for East Valley businesses. Coming soon.">
+  <meta property="og:description" content="AZ Botsmith sets up AI phone, review and follow-up help for East Valley restaurants, in person, and makes your website and menus easy for every guest to read.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://azbotsmith.com/">
   <meta property="og:image" content="https://azbotsmith.com/og-image.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="AZ Botsmith robot-head logo with the words AZ Botsmith, and the line: AI setup and website accessibility for East Valley businesses. Coming soon.">
+  <meta property="og:image:alt" content="AZ Botsmith robot-head logo with the words AZ Botsmith, and the line: AI setup and website accessibility for East Valley businesses.">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="apple-touch-icon" href="apple-touch-icon.png">
-  <style>
-    :root { --bg:#1c1a18; --surface:#262220; --text:#f3ece2; --muted:#e8ddd0; --ember:#ff8a3d; --spark:#ffb066; --line:#4a3a2e; }
-    * { box-sizing: border-box; }
-    html, body { margin:0; padding:0; }
-    body { background:var(--bg); color:var(--text); font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; line-height:1.6; min-height:100vh; display:flex; flex-direction:column; }
-    .wrap { width:100%; max-width:44rem; margin:0 auto; padding:0 1.25rem; }
-    main { flex:1; display:flex; align-items:center; }
-    .hero { text-align:center; padding:2.5rem 0; width:100%; }
-    .scene { width:min(400px, 92vw); height:auto; display:block; margin:0 auto 1rem; }
-    /* Hammer swing: one cycle is 1.2 s. The resting style is the mid-swing pose, shown when motion is reduced. */
-    .arm { transform-box: view-box; transform-origin: 122px 134px; transform: rotate(-32deg); animation: swing 1.2s cubic-bezier(.4,0,.6,1) infinite; }
-    .body, .tongs-arm { transform-box: view-box; transform-origin: 90px 246px; animation: recoil 1.2s ease-out infinite; }
-    @keyframes recoil {
-      0%, 52%, 70%, 100% { transform: translateY(0) scaleY(1); }
-      55% { transform: translateY(1.5px) scaleY(.985); }
-      62% { transform: translateY(0) scaleY(1); }
-    }
-    .wp-halo, .glow { animation: pulse 1.2s ease-out infinite; }
-    @keyframes pulse {
-      0%, 50%, 100% { opacity:.7; }
-      55% { opacity:1; }
-      75% { opacity:.7; }
-    }
-    @keyframes swing {
-      0%   { transform: rotate(-6deg); }
-      34%  { transform: rotate(-84deg); animation-timing-function: cubic-bezier(.55,.05,.85,.4); }
-      54%  { transform: rotate(1.5deg); }
-      59%  { transform: rotate(-2.5deg); }
-      66%  { transform: rotate(-1deg); }
-      100% { transform: rotate(-6deg); }
-    }
-    .sparks text { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; font-weight:700; fill:#ffb066; filter: drop-shadow(0 0 3px #ff8a3d); transform-box: fill-box; transform-origin: center; opacity:0; animation: spark 1.2s ease-out infinite; }
-    @keyframes spark {
-      0%, 56% { opacity:0; transform: translate(0, 4px) scale(.5); }
-      62%     { opacity:1; transform: translate(0, 0) scale(1); }
-      88%     { opacity:0; transform: translate(2px, -26px) scale(1); }
-      100%    { opacity:0; }
-    }
-    .sparks .s2 { animation-delay:.04s; }
-    .sparks .s3 { animation-delay:.02s; }
-    h1 { font-size: clamp(2.4rem, 9vw, 4.2rem); line-height:1.1; margin:0 0 .75rem; letter-spacing:.02em; font-weight:800; }
-    h1 .ember { color:var(--ember); }
-    .tagline { font-size: clamp(1.15rem, 4.2vw, 1.6rem); color:var(--muted); margin:0 0 2rem; }
-    .soon { display:inline-block; margin:0 0 2rem; padding:.35rem 1.1rem; border:2px solid var(--ember); border-radius:999px; color:var(--spark); font-weight:700; letter-spacing:.12em; text-transform:uppercase; font-size:1rem; }
-    .contact { font-size:1.15rem; margin:0; }
-    a { color:var(--spark); text-decoration:underline; text-underline-offset:.2em; text-decoration-thickness:2px; overflow-wrap:anywhere; }
-    a:hover { color:var(--ember); }
-    a:focus-visible { outline:3px solid var(--spark); outline-offset:4px; border-radius:3px; }
-    footer { border-top:1px solid var(--line); color:var(--muted); text-align:center; padding:1.25rem 0; font-size:.95rem; }
-    footer .recent { display:inline-block; margin-top:.35rem; }
-    @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation:none !important; transition:none !important; scroll-behavior:auto !important; } .sparks > * { opacity:0; } }
-  </style>
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="stylesheet" href="site.css">
 </head>
 <body>
-  <main class="wrap">
-    <div class="hero">
-      <svg class="scene" viewBox="0 0 400 270" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+  <a class="skip" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><rect width="64" height="64" rx="12" fill="#1c1a18"/><g transform="translate(7.425 5.000) scale(0.3234)"><g transform="translate(-4 -3)"><path d="M80.00 19.00 H80.00 C82.21 19.00 84.00 20.79 84.00 23.00 V37.00 C84.00 39.21 82.21 41.00 80.00 41.00 H80.00 C77.79 41.00 76.00 39.21 76.00 37.00 V23.00 C76.00 20.79 77.79 19.00 80.00 19.00 Z" fill="#8a7a6a"/><path d="M69.00 14.00 C69.00 7.92 73.92 3.00 80.00 3.00 C86.08 3.00 91.00 7.92 91.00 14.00 C91.00 20.08 86.08 25.00 80.00 25.00 C73.92 25.00 69.00 20.08 69.00 14.00 Z" fill="#ff8a3d"/><path d="M11.00 96.00 H15.00 C18.87 96.00 22.00 99.13 22.00 103.00 V125.00 C22.00 128.87 18.87 132.00 15.00 132.00 H11.00 C7.13 132.00 4.00 128.87 4.00 125.00 V103.00 C4.00 99.13 7.13 96.00 11.00 96.00 Z" fill="#8a7a6a"/><path d="M145.00 96.00 H149.00 C152.87 96.00 156.00 99.13 156.00 103.00 V125.00 C156.00 128.87 152.87 132.00 149.00 132.00 H145.00 C141.13 132.00 138.00 128.87 138.00 125.00 V103.00 C138.00 99.13 141.13 96.00 145.00 96.00 Z" fill="#8a7a6a"/><path d="M52.00 38.00 H108.00 C127.88 38.00 144.00 54.12 144.00 74.00 V134.00 C144.00 153.88 127.88 170.00 108.00 170.00 H52.00 C32.12 170.00 16.00 153.88 16.00 134.00 V74.00 C16.00 54.12 32.12 38.00 52.00 38.00 Z" fill="#8a7a6a"/><path d="M60.00 76.00 H100.00 C114.36 76.00 126.00 87.64 126.00 102.00 V108.00 C126.00 122.36 114.36 134.00 100.00 134.00 H60.00 C45.64 134.00 34.00 122.36 34.00 108.00 V102.00 C34.00 87.64 45.64 76.00 60.00 76.00 Z" fill="#1c1a18"/><path d="M48.00 105.00 C48.00 98.37 53.37 93.00 60.00 93.00 C66.63 93.00 72.00 98.37 72.00 105.00 C72.00 111.63 66.63 117.00 60.00 117.00 C53.37 117.00 48.00 111.63 48.00 105.00 Z" fill="#ffb066"/><path d="M88.00 105.00 C88.00 98.37 93.37 93.00 100.00 93.00 C106.63 93.00 112.00 98.37 112.00 105.00 C112.00 111.63 106.63 117.00 100.00 117.00 C93.37 117.00 88.00 111.63 88.00 105.00 Z" fill="#ffb066"/></g></g></svg><span><span class="ember">AZ</span> Botsmith</span></a>
+      <nav aria-label="Main">
+        <ul class="nav-desktop">
+          <li><a href="index.html" aria-current="page">Home</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="sample-report.html">Sample report</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+          <li><a href="accessibility.html">Accessibility</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <details class="nav-mobile">
+          <summary>Menu</summary>
+          <ul>
+          <li><a href="index.html" aria-current="page">Home</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="sample-report.html">Sample report</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+          <li><a href="accessibility.html">Accessibility</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </details>
+      </nav>
+    </div>
+  </header>
+  <main id="main" tabindex="-1">
+    <div class="wrap">
+      <div class="hero">
+        <svg class="scene" viewBox="0 0 400 270" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
         <ellipse cx="205" cy="252" rx="175" ry="9" fill="#262220"/>
         <rect x="180" y="240" width="56" height="12" rx="3" fill="#3a2c22"/>
         <g transform="translate(150 150) scale(0.62)">
@@ -170,16 +149,107 @@
           <text class="s4" x="312" y="176" font-size="30">1</text>
         </g>
       </svg>
-      <h1><span class="ember">AZ</span> Botsmith</h1>
-      <p class="tagline">AI setup and accessible websites, forged in Mesa, Arizona.</p>
-      <p class="soon">Coming soon</p>
-      <p class="contact">Questions? Email <a href="mailto:hello@azbotsmith.com">hello@azbotsmith.com</a></p>
+        <h1><span class="ember">AZ</span> Botsmith</h1>
+        <p class="lede">AI help and accessible websites for East Valley restaurants, set up in person.</p>
+        <div class="cta-row"><a class="btn" href="mailto:hello@azbotsmith.com?subject=Hello%20from%20azbotsmith.com">Get in touch</a><a class="btn alt" href="services.html#restaurants">See the restaurant package</a></div>
+      </div>
     </div>
+    <section aria-labelledby="recent">
+      <div class="wrap">
+        <h2 id="recent">Recent work</h2>
+        <div class="grid three">
+          <div class="card">
+            <h3><a href="https://dangerousmunitionsnearme.com">Dangerous Munitions Near Me</a></h3>
+            <p>A free map Donovan built that shows former military and defense sites, and what public records say about them.</p>
+          </div>
+          <div class="card">
+            <h3><a href="https://zombielaws.org/">ZombieLaws.org</a></h3>
+            <p>A public record of state laws struck down in court.</p>
+          </div>
+          <div class="card">
+            <h3><a href="https://buriedriskreports.com/">Buried Risk Reports</a></h3>
+            <p>Checked and corrected munitions and hazardous-site location data for data buyers.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="band" aria-labelledby="busy">
+      <div class="wrap narrow">
+        <h2 id="busy">Busy service? We help.</h2>
+        <p>AZ Botsmith sets up an AI helper that answers phone and text questions when your host stand is slammed, and catches reservation and private-event requests so they reach your manager. It drafts polite replies to reviews and thank-you notes after big parties. <strong>You approve everything before it goes out</strong>, and allergy questions always go to a person.</p>
+        <p>We also check your website and menus for accessibility problems and turn picture-only menus into real text that every guest, and every screen reader, can read. Then we re-check each month and send you a short note on what changed.</p>
+        <p><strong>We&rsquo;re local, and we come to you.</strong></p>
+      </div>
+    </section>
+    <section aria-labelledby="package">
+      <div class="wrap">
+        <p class="eyebrow">Our lead offer</p>
+        <h2 id="package">The East Valley Restaurant Package, fully managed</h2>
+        <p class="lede">For independent, upscale sit-down restaurants that live on reservations, parties, private events and reviews.</p>
+        <p>The edge isn&rsquo;t the software. It&rsquo;s a local person who shows up in person, sets everything up in your restaurant, handles it every month, and is the one person to call. One bill and one accountable person for the phones, the website accessibility, your Google listing and your online menu.</p>
+        <div class="grid three">
+          <div class="card">
+            <h3>Phones answered 24/7</h3>
+            <p>An AI phone line answers hours, directions, reservations and FAQs, day or night. We tweak what it says each month for specials and holiday hours. <strong>Allergy questions always go to a human.</strong></p>
+          </div>
+          <div class="card">
+            <h3>Your online presence kept current</h3>
+            <p>Website accessibility monitoring with fixes flagged, and your Google Business listing and online menu kept up to date. You approve before anything posts.</p>
+          </div>
+          <div class="card">
+            <h3>One local contact</h3>
+            <p>In-person setup at your restaurant, a short monthly check-in report, and one local East Valley person to call when you need something.</p>
+          </div>
+        </div>
+        <p style="margin-top:1.25rem"><a href="services.html#restaurants">See everything in the restaurant package</a></p>
+      </div>
+    </section>
+    <section aria-labelledby="hvac-home">
+      <div class="wrap">
+        <p class="eyebrow">New package</p>
+        <h2 id="hvac-home">The East Valley HVAC Package, fully managed</h2>
+        <div class="card">
+          <p>Run a heating and cooling company? We answer your phones 24/7, send emergencies to your on-call tech and book routine visits into your schedule. Anything involving gas smells, carbon monoxide or burning smells always goes to a human. We also keep your Google listing current, draft review replies for your approval, send maintenance-plan reminders before summer and winter, and monitor your website accessibility. One local East Valley contact, one bill.</p>
+          <p><a href="services.html#hvac">See everything in the HVAC package</a></p>
+        </div>
+      </div>
+    </section>
+    <section class="band" aria-labelledby="how">
+      <div class="wrap">
+        <h2 id="how">How it works</h2>
+        <ol class="steps">
+          <li><strong>Walk-through</strong> We visit and talk with the owner or general manager about how calls, events and reviews work today.</li>
+          <li><strong>Setup</strong> We set things up in person, in your own accounts, over a few visits we agree with you.</li>
+          <li><strong>Staff run-through</strong> A short session so your team knows what the AI does, what it passes to a person, and how to approve drafts.</li>
+          <li><strong>Monthly check</strong> We re-scan your site each month and when your menu changes, then send a short note on what changed.</li>
+        </ol>
+      </div>
+    </section>
+    <section aria-labelledby="control">
+      <div class="wrap narrow">
+        <div class="callout">
+          <h2 id="control">You stay in charge</h2>
+          <ul class="tidy">
+            <li>Nothing posts or sends until you approve it.</li>
+            <li>Allergy questions always go to a person, never to the AI.</li>
+            <li>Tools are set up in your name and on your card, so your data stays with you.</li>
+          </ul>
+        </div>
+        <p style="margin-top:1.5rem">Run a different kind of business? We also set up AI and check websites for <a href="services.html#other">other East Valley small businesses</a>.</p>
+      </div>
+    </section>
+    <section class="band" aria-labelledby="start">
+      <div class="wrap narrow" style="text-align:center">
+        <h2 id="start">Questions about your business?</h2>
+        <p>Send us a short email and we&rsquo;ll set up a time to talk.</p>
+        <div class="cta-row"><a class="btn" href="mailto:hello@azbotsmith.com?subject=Hello%20from%20azbotsmith.com">Get in touch</a></div>
+      </div>
+    </section>
   </main>
-  <footer>
-    <div class="wrap">&copy; 2026 AZ Botsmith<br>
-      <span class="recent">Recent work: <a href="https://dangerousmunitionsnearme.com">Dangerous Munitions Near Me</a> is a free map Donovan built that shows former military and defense sites, and what public records say about them.</span><br>
-      <span class="recent"><a href="https://zombielaws.org/">ZombieLaws.org</a> &mdash; a public record of state laws struck down in court</span>
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>&copy; 2026 AZ Botsmith</p>
+      <p><a href="accessibility.html">Accessibility statement</a> &middot; <a href="contact.html">Contact</a></p>
     </div>
   </footer>
 </body>

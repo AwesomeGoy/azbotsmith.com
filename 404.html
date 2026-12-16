@@ -9,45 +9,157 @@
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32">
   <link rel="icon" href="/icon-192.png" type="image/png" sizes="192x192">
-  <style>
-    :root { --bg:#1c1a18; --surface:#262220; --text:#f3ece2; --muted:#e8ddd0; --ember:#ff8a3d; --spark:#ffb066; --line:#4a3a2e; }
-    * { box-sizing: border-box; }
-    html, body { margin:0; padding:0; }
-    body { background:var(--bg); color:var(--text); font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; line-height:1.6; min-height:100vh; display:flex; flex-direction:column; }
-    .wrap { width:100%; max-width:44rem; margin:0 auto; padding:0 1.25rem; }
-    main { flex:1; display:flex; align-items:center; }
-    .hero { text-align:center; padding:3rem 0; width:100%; }
-    .anvil { width:min(220px, 70vw); height:auto; display:block; margin:0 auto 1.5rem; }
-    h1 { font-size: clamp(2.4rem, 9vw, 4.2rem); line-height:1.1; margin:0 0 .75rem; letter-spacing:.02em; font-weight:800; }
-    h1 .ember { color:var(--ember); }
-    .tagline { font-size: clamp(1.15rem, 4.2vw, 1.6rem); color:var(--muted); margin:0 0 2rem; }
-    .soon { display:inline-block; margin:0 0 2rem; padding:.35rem 1.1rem; border:2px solid var(--ember); border-radius:999px; color:var(--spark); font-weight:700; letter-spacing:.12em; text-transform:uppercase; font-size:1rem; }
-    .contact { font-size:1.15rem; margin:0; }
-    a { color:var(--spark); text-decoration:underline; text-underline-offset:.2em; text-decoration-thickness:2px; overflow-wrap:anywhere; }
-    a:hover { color:var(--ember); }
-    a:focus-visible { outline:3px solid var(--spark); outline-offset:4px; border-radius:3px; }
-    footer { border-top:1px solid var(--line); color:var(--muted); text-align:center; padding:1.25rem 0; font-size:.95rem; }
-    @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation:none !important; transition:none !important; scroll-behavior:auto !important; } }
-  </style>
+  <meta property="og:title" content="Page Not Found | AZ Botsmith">
+  <meta property="og:description" content="That page could not be found. Return to the AZ Botsmith home page.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://azbotsmith.com/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="AZ Botsmith robot-head logo with the words AZ Botsmith, and the line: AI setup and website accessibility for East Valley businesses.">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="stylesheet" href="/site.css">
+  <link rel="stylesheet" href="site.css">
 </head>
 <body>
-  <main class="wrap">
-    <div class="hero">
-      <svg class="anvil" viewBox="0 0 240 170" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
-      <g fill="#ffb066">
-        <path d="M172 14l4 10 10 4-10 4-4 10-4-10-10-4 10-4z"/>
-        <path d="M204 40l2.5 6 6 2.5-6 2.5-2.5 6-2.5-6-6-2.5 6-2.5z"/>
-        <path d="M150 46l2 5 5 2-5 2-2 5-2-5-5-2 5-2z"/>
-      </g>
-      <path d="M12 60h156L224 72q-30 2-46 14-8 7-8 14 0 8 6 12-16 8-30 8h-4v20h22v18H42v-18h22v-20h-4C44 120 26 108 18 88 14 78 12 68 12 60z" fill="#ff8a3d"/>
-          </svg>
-      <h1>Page not found</h1>
-      <p class="tagline">That page isn't here, but <a href="/">AZ Botsmith</a> is.</p>
-      <p class="contact">Questions? Email <a href="mailto:hello@azbotsmith.com">hello@azbotsmith.com</a></p>
+  <a class="skip" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="/index.html"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><rect width="64" height="64" rx="12" fill="#1c1a18"/><g transform="translate(7.425 5.000) scale(0.3234)"><g transform="translate(-4 -3)"><path d="M80.00 19.00 H80.00 C82.21 19.00 84.00 20.79 84.00 23.00 V37.00 C84.00 39.21 82.21 41.00 80.00 41.00 H80.00 C77.79 41.00 76.00 39.21 76.00 37.00 V23.00 C76.00 20.79 77.79 19.00 80.00 19.00 Z" fill="#8a7a6a"/><path d="M69.00 14.00 C69.00 7.92 73.92 3.00 80.00 3.00 C86.08 3.00 91.00 7.92 91.00 14.00 C91.00 20.08 86.08 25.00 80.00 25.00 C73.92 25.00 69.00 20.08 69.00 14.00 Z" fill="#ff8a3d"/><path d="M11.00 96.00 H15.00 C18.87 96.00 22.00 99.13 22.00 103.00 V125.00 C22.00 128.87 18.87 132.00 15.00 132.00 H11.00 C7.13 132.00 4.00 128.87 4.00 125.00 V103.00 C4.00 99.13 7.13 96.00 11.00 96.00 Z" fill="#8a7a6a"/><path d="M145.00 96.00 H149.00 C152.87 96.00 156.00 99.13 156.00 103.00 V125.00 C156.00 128.87 152.87 132.00 149.00 132.00 H145.00 C141.13 132.00 138.00 128.87 138.00 125.00 V103.00 C138.00 99.13 141.13 96.00 145.00 96.00 Z" fill="#8a7a6a"/><path d="M52.00 38.00 H108.00 C127.88 38.00 144.00 54.12 144.00 74.00 V134.00 C144.00 153.88 127.88 170.00 108.00 170.00 H52.00 C32.12 170.00 16.00 153.88 16.00 134.00 V74.00 C16.00 54.12 32.12 38.00 52.00 38.00 Z" fill="#8a7a6a"/><path d="M60.00 76.00 H100.00 C114.36 76.00 126.00 87.64 126.00 102.00 V108.00 C126.00 122.36 114.36 134.00 100.00 134.00 H60.00 C45.64 134.00 34.00 122.36 34.00 108.00 V102.00 C34.00 87.64 45.64 76.00 60.00 76.00 Z" fill="#1c1a18"/><path d="M48.00 105.00 C48.00 98.37 53.37 93.00 60.00 93.00 C66.63 93.00 72.00 98.37 72.00 105.00 C72.00 111.63 66.63 117.00 60.00 117.00 C53.37 117.00 48.00 111.63 48.00 105.00 Z" fill="#ffb066"/><path d="M88.00 105.00 C88.00 98.37 93.37 93.00 100.00 93.00 C106.63 93.00 112.00 98.37 112.00 105.00 C112.00 111.63 106.63 117.00 100.00 117.00 C93.37 117.00 88.00 111.63 88.00 105.00 Z" fill="#ffb066"/></g></g></svg><span><span class="ember">AZ</span> Botsmith</span></a>
+      <nav aria-label="Main">
+        <ul class="nav-desktop">
+          <li><a href="/index.html">Home</a></li>
+          <li><a href="/services.html">Services</a></li>
+          <li><a href="/sample-report.html">Sample report</a></li>
+          <li><a href="/about.html">About</a></li>
+          <li><a href="/faq.html">FAQ</a></li>
+          <li><a href="/accessibility.html">Accessibility</a></li>
+          <li><a href="/contact.html">Contact</a></li>
+        </ul>
+        <details class="nav-mobile">
+          <summary>Menu</summary>
+          <ul>
+          <li><a href="/index.html">Home</a></li>
+          <li><a href="/services.html">Services</a></li>
+          <li><a href="/sample-report.html">Sample report</a></li>
+          <li><a href="/about.html">About</a></li>
+          <li><a href="/faq.html">FAQ</a></li>
+          <li><a href="/accessibility.html">Accessibility</a></li>
+          <li><a href="/contact.html">Contact</a></li>
+          </ul>
+        </details>
+      </nav>
+    </div>
+  </header>
+  <main id="main" tabindex="-1">
+    <div class="wrap">
+      <div class="hero">
+        <svg class="scene" viewBox="0 0 400 270" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+        <ellipse cx="205" cy="252" rx="175" ry="9" fill="#262220"/>
+        <rect x="180" y="240" width="56" height="12" rx="3" fill="#3a2c22"/>
+        <g transform="translate(150 150) scale(0.62)">
+          <path d="M12 60h156L224 72q-30 2-46 14-8 7-8 14 0 8 6 12-16 8-30 8h-4v20h22v18H42v-18h22v-20h-4C44 120 26 108 18 88 14 78 12 68 12 60z" fill="#ff8a3d"/>
+        </g>
+        <defs>
+          <linearGradient id="metal" x1="0" y1="0" x2="1" y2="0">
+            <stop offset="0" stop-color="#4e463f"/><stop offset=".4" stop-color="#756a5e"/><stop offset=".8" stop-color="#8d7e6f"/><stop offset="1" stop-color="#a08a74"/>
+          </linearGradient>
+          <linearGradient id="far" x1="0" y1="0" x2="1" y2="0">
+            <stop offset="0" stop-color="#3f3832"/><stop offset="1" stop-color="#5b5148"/>
+          </linearGradient>
+          <linearGradient id="leather" x1="0" y1="0" x2="1" y2="0">
+            <stop offset="0" stop-color="#3a271c"/><stop offset=".6" stop-color="#4d3323"/><stop offset="1" stop-color="#6b4630"/>
+          </linearGradient>
+          <radialGradient id="forge" cx=".5" cy=".5" r=".5">
+            <stop offset="0" stop-color="#ff9a45" stop-opacity=".5"/><stop offset=".45" stop-color="#ff7a2a" stop-opacity=".2"/><stop offset="1" stop-color="#ff7a2a" stop-opacity="0"/>
+          </radialGradient>
+          <radialGradient id="hot" cx=".5" cy=".4" r=".6">
+            <stop offset="0" stop-color="#fff3cf"/><stop offset=".45" stop-color="#ffb04a"/><stop offset="1" stop-color="#ee6418"/>
+          </radialGradient>
+        </defs>
+        <!-- far arm: from the far shoulder, reaching down to the anvil with tongs on the hot workpiece -->
+        <g class="tongs-arm" stroke="#1c1a18" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+          <path d="M80 130q10 26 34 40 24 12 50 12" fill="none" stroke="#1c1a18" stroke-width="18"/>
+          <path d="M80 130q10 26 34 40 24 12 50 12" fill="none" stroke="url(#far)" stroke-width="12"/>
+          <circle cx="112" cy="166" r="6" fill="#5b5148" stroke-width="2.5"/>
+        </g>
+        <g class="body" stroke="#1c1a18" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+          <ellipse class="glow" cx="232" cy="184" rx="120" ry="80" fill="url(#forge)" stroke="none"/>
+          <!-- FAR side: back leg, set behind, foot pointing at the anvil -->
+          <path d="M70 184q-14 14-12 30 1 10-2 20" fill="none" stroke="#1c1a18" stroke-width="20"/>
+          <path d="M70 184q-14 14-12 30 1 10-2 20" fill="none" stroke="url(#far)" stroke-width="14"/>
+          <path d="M40 235h26q13 0 16 7-1 8-12 8H42q-7 0-7-7t5-8z" fill="#554b43"/>
+          <!-- pelvis -->
+          <path d="M58 170h54q7 0 7 10t-7 10H58q-7 0-7-10t7-10z" fill="#4d453e"/>
+          <!-- torso in profile, leaning toward the anvil: rounded back (left), chest (right) -->
+          <path d="M68 112q-20 6-20 32 0 18 4 32h56q12-10 16-28 4-24-12-34-9-4-20-4t-24 2z" fill="url(#metal)"/>
+          <!-- apron on the front of the body, toward the anvil -->
+          <path d="M82 126q22 7 42-2l0 58q-22 6-46 0z" fill="url(#leather)" stroke-width="2.5"/>
+          <path d="M66 120q26 9 58 0" fill="none" stroke="#2e1d14" stroke-width="4"/>
+          <path d="M124 120l6 8" fill="none" stroke="#2e1d14" stroke-width="4"/>
+          <circle cx="100" cy="150" r="4" fill="#ffb066" stroke="none"/>
+          <path d="M114 116q14 12 12 32-1 16-6 26" fill="none" stroke="#ff9a55" stroke-width="2.5" opacity=".6"/>
+          <!-- NEAR side: front leg, knee bent forward toward the anvil, foot planted pointing at it -->
+          <path d="M96 182q-2 14 6 24 8 10 4 28" fill="none" stroke="#1c1a18" stroke-width="25"/>
+          <path d="M96 182q-2 14 6 24 8 10 4 28" fill="none" stroke="#6e6258" stroke-width="19"/>
+          <circle cx="101" cy="206" r="7" fill="#7d7064" stroke-width="2.5"/>
+          <path d="M90 236h34q15 0 17 7 0 7-12 7H92q-8 0-8-7t6-7z" fill="#8a7a6a"/>
+          <path d="M124 238q8 2 11 8" fill="none" stroke="#5a5048" stroke-width="2"/>
+        </g>
+        <g stroke="#1c1a18" stroke-width="3" stroke-linejoin="round">
+          <rect x="80" y="100" width="20" height="16" fill="#5a5048"/>
+          <line x1="90" y1="34" x2="90" y2="20" stroke-width="4"/>
+          <circle cx="90" cy="16" r="6" fill="#ffb066"/>
+          <rect x="52" y="32" width="76" height="70" rx="20" fill="#8a7a6a"/>
+          <rect x="64" y="50" width="54" height="32" rx="12" fill="#1c1a18" stroke="none"/>
+          <circle cx="80" cy="66" r="7" fill="#ffb066" stroke="none"/>
+          <circle cx="102" cy="66" r="7" fill="#ffb066" stroke="none"/>
+          <path d="M82 92q9 6 18 0" fill="none" stroke="#ffb066" stroke-width="3.5" stroke-linecap="round"/>
+          <rect x="44" y="58" width="10" height="18" rx="4" fill="#5a5048"/>
+          <rect x="126" y="58" width="10" height="18" rx="4" fill="#5a5048"/>
+        </g>
+        <g class="arm" stroke="#1c1a18" stroke-width="3" stroke-linejoin="round">
+          <!-- hammer handle: runs straight out from the shoulder, in line with the forearm, through the fist to the head -->
+          <rect x="146" y="131" width="86" height="10" rx="5" fill="#b07a45"/>
+          <!-- hammer head: crosswise (upright) at the far end of the handle; its bottom face strikes the anvil -->
+          <rect x="222" y="132" width="28" height="55" rx="5" fill="#9a8c7c"/>
+          <rect x="222" y="171" width="28" height="16" rx="4" fill="#7d7064"/>
+          <!-- forearm -->
+          <rect x="106" y="126" width="50" height="20" rx="10" fill="#7d7064"/>
+          <!-- fist wrapped around the butt end of the handle -->
+          <circle cx="152" cy="136" r="13" fill="#8a7a6a"/>
+          <path d="M146 126q7 4 6 11" fill="none" stroke="#5a5048" stroke-width="2.5" stroke-linecap="round"/>
+        </g>
+        <!-- hot workpiece on the anvil face, under the hammer; its left end shows beside the hammer head -->
+        <g class="workpiece" stroke="#7a2e08" stroke-width="1.5">
+          <ellipse class="wp-halo" cx="232" cy="182" rx="44" ry="18" fill="url(#forge)" stroke="none"/>
+          <rect x="204" y="176" width="56" height="11" rx="3" fill="url(#hot)"/>
+        </g>
+        <!-- tongs gripping the left end of the workpiece -->
+        <g class="tongs" stroke="#1c1a18" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">
+          <path d="M166 178q14-3 30-4l12 1q3 1 3 3l-16-1q-14 1-27 4z" fill="#3a342e"/>
+          <path d="M166 186q14 3 30 4l12-1q3-1 3-3l-16 1q-14-1-27-4z" fill="#3a342e"/>
+          <circle cx="165" cy="182" r="8.5" fill="#5b5148" stroke-width="2.5"/>
+          <path d="M161 177q4 5 0 10" fill="none" stroke="#3f3832" stroke-width="2"/>
+        </g>
+        <g class="sparks">
+          <text class="s1" x="258" y="180" font-size="34">1</text>
+          <text class="s2" x="284" y="184" font-size="34">0</text>
+          <text class="s3" x="186" y="180" font-size="30">0</text>
+          <text class="s4" x="312" y="176" font-size="30">1</text>
+        </g>
+      </svg>
+        <h1>Page not found</h1>
+        <p class="lede">That page isn&rsquo;t here, but <a href="/index.html">AZ Botsmith</a> is.</p>
+        <div class="cta-row"><a class="btn" href="/index.html">Go to the home page</a><a class="btn alt" href="/services.html">See services</a></div>
+      </div>
     </div>
   </main>
-  <footer>
-    <div class="wrap">&copy; 2026 AZ Botsmith</div>
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>&copy; 2026 AZ Botsmith</p>
+      <p><a href="/accessibility.html">Accessibility statement</a> &middot; <a href="/contact.html">Contact</a></p>
+    </div>
   </footer>
 </body>
 </html>
