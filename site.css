@@ -105,8 +105,8 @@ tbody th { width:34%; font-weight:700; }
 .site-footer p { margin:0; }
 
 /* robot scene animation: one cycle is 1.2 s. The resting style is the mid-swing pose, shown when motion is reduced. */
-.arm { transform-box: view-box; transform-origin: 122px 134px; transform: rotate(-32deg); animation: swing 1.2s cubic-bezier(.4,0,.6,1) infinite; }
-.body, .tongs-arm { transform-box: view-box; transform-origin: 90px 246px; animation: recoil 1.2s ease-out infinite; }
+.arm { transform-box: view-box; transform-origin: 204px 136px; transform: rotate(-32deg); animation: swing 1.2s cubic-bezier(.4,0,.6,1) infinite; }
+.body, .tongs-arm { transform-box: view-box; transform-origin: 165px 246px; animation: recoil 1.2s ease-out infinite; }
 @keyframes recoil {
   0%, 52%, 70%, 100% { transform: translateY(0) scaleY(1); }
   55% { transform: translateY(1.5px) scaleY(.985); }
