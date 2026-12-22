@@ -1,0 +1,48 @@
+# AZ Botsmith
+
+> AZ Botsmith is a small shop in Mesa, Arizona, run by Donovan Williams. It does AEO (AI search visibility) and WCAG website accessibility audits and fixes for businesses across Maricopa County, Arizona, with in-person visits in the East Valley (Mesa, Gilbert, Chandler, Tempe and Apache Junction). It also builds websites, makes custom AI tools, and does fact-checked research.
+
+Every project starts with a free walk-through, in person or by email. Pricing is shared after a free conversation about your needs.
+
+## Services
+
+- AEO Check (AI search visibility): Checks how easily AI search tools such as ChatGPT, Google's AI answers and Perplexity can read and describe a business website, then gives a plain-language list of fixes. AZ Botsmith does not promise that any AI tool will recommend a business.
+- Website Accessibility Check: An automated scan of up to 5 pages and PDF documents against WCAG accessibility basics, with a plain-language before table and a proposed list of fixes.
+- Accessibility Fix Package: Fixes the issues found in the check (text in place of images, contrast, link names, page structure) and re-scans. Picture-only pages and documents can be turned into real text.
+- Monthly Accessibility Monitoring: A monthly re-scan of key pages and a short note on what changed.
+- Websites: Accessible websites, built and set up in the client's own accounts.
+- AI Starter Setup Visit: In-person setup of one or two AI tools for everyday jobs, custom prompts, and a one-page cheat sheet.
+- AI Assistant for a Business: A phone, text or website assistant that answers common questions and captures leads. The business approves anything it sends out.
+- Staff AI Training Session: A hands-on session using a team's real work, plus a simple guide to what data goes where.
+- AI Research, Verified by a Human: Several AI tools gather information such as market research, competitor checks, permit and licensing lookups, and public records, then a local person checks every fact against original sources.
+- The East Valley HVAC Package, fully managed: For local heating and cooling companies across the East Valley. An AI phone line answers 24/7, sends emergencies to the on-call tech and books routine visits, and AZ Botsmith keeps the Google listing current and drafts review replies for approval.
+
+## Service area
+
+- Based in Mesa, Arizona.
+- AEO and WCAG website audits for businesses across Maricopa County, Arizona.
+- In-person visits in the East Valley: Mesa, Gilbert, Chandler, Tempe and Apache Junction.
+
+## Pages
+
+- [Home](https://azbotsmith.com/): Overview of AZ Botsmith's AEO and WCAG website audits, recent work and free tools.
+- [Services](https://azbotsmith.com/services.html): AEO and WCAG accessibility checks, fixes and monitoring, plus websites, AI setup, AI assistants, staff training, research and the HVAC package.
+- [About](https://azbotsmith.com/about.html): Who runs AZ Botsmith and how it works: plain words, client approval first, and work set up in the client's own accounts.
+- [FAQ](https://azbotsmith.com/faq.html): Plain answers about approvals, accessibility limits, in-person visits, setup time, account ownership, call recordings, monitoring, HVAC companies and pricing.
+- [Accessibility statement](https://azbotsmith.com/accessibility.html): The site's WCAG 2.1 Level AA goal, what has been tested, known limits, and how to report a problem.
+- [Contact](https://azbotsmith.com/contact.html): How to reach AZ Botsmith, what to include in a message, and where it works.
+
+## Recent work and free tools
+
+- Dangerous Munitions Near Me: A free, sourced public map of documented military, industrial, chemical, nuclear and historical environmental hazards, searchable by ZIP code, city or town.
+- ZombieLaws.org: A public record of state laws that courts struck down, blocked or held unconstitutional, across all 50 states.
+- Buried Risk Reports: A licensed data file of munitions and buried-hazard sites from U.S., Canadian and European public records.
+- Window Watch: An app that shows when a cruise line opens and closes booking for excursions, dining, spa and shows.
+- Website Hygiene Scanner: A free, open-source Python command-line tool on GitHub that checks any webpage for WCAG accessibility basics and AEO machine-readability.
+
+## Contact
+
+- Email: hello@azbotsmith.com
+- Phone: (480) 270-4787
+- Website: https://azbotsmith.com
+- Sitemap: [sitemap.xml](https://azbotsmith.com/sitemap.xml)
