@@ -78,6 +78,8 @@ section { padding:2.75rem 0; }
 .card p:last-child, .card ul:last-child { margin-bottom:0; }
 .band .card { background:var(--surface2); }
 .price { display:inline-block; margin:.25rem 0 0; padding:.2rem .75rem; border:1px solid var(--accent); border-radius:999px; color:var(--accent); font-weight:700; font-size:.95rem; }
+.price-link, .price-link:visited { color:#ffffff; background:var(--accent); border-color:var(--accent); text-decoration:underline; text-underline-offset:.15em; cursor:pointer; }
+.price-link:hover, .price-link:active { color:#ffffff; background:var(--accent-dark); border-color:var(--accent-dark); }
 .meta { color:var(--muted); font-size:.98rem; margin-bottom:.6rem; }
 .steps { counter-reset:step; list-style:none; margin:0; padding:0; display:grid; gap:1rem; grid-template-columns:1fr; }
 @media (min-width:44rem) { .steps { grid-template-columns:repeat(4, 1fr); } }
