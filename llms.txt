@@ -43,6 +43,7 @@ Every project starts with a free walk-through, in person or by email. Pricing is
 - [OffshoringSucks.com](https://offshoringsucks.com/): A public tracker of U.S. corporate layoffs, offshoring and foreign-worker filings, built from primary state WARN notices, SEC filings and Department of Labor records.
 - [Keep It Local USA](https://keepitlocalusa.org/): A directory of U.S.-based alternatives for customer support, banking, telecom and software, sharing the same primary-source company dataset so people can compare where their money goes.
 - [Water Haulers Near Me](https://waterhaulersnearme.com/): A free, plain-English directory of Arizona bulk water delivery haulers for cisterns, storage tanks, pools, job sites and ranches, where every listing is confirmed by phone with the hauler first.
+- Live Before & After demo: [Before demo](https://before.azbotsmith.com/) and [After demo](https://after.azbotsmith.com/) show the same fictional Mesa HVAC company, Sunburst Cooling & Heating (AZ Botsmith Demo), as a typical small-business site (WCAG 29/100, AEO 25/100) and rebuilt by AZ Botsmith (WCAG 100/100, AEO 100/100).
 
 ## Contact
 
