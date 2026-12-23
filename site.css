@@ -155,3 +155,43 @@ body#top:focus { outline:none; }
 .to-top:focus-visible { outline:3px solid var(--accent); outline-offset:3px; }
 /* keep the button clear of the footer text and links */
 .site-footer { padding-bottom:4.5rem; }
+
+/* 2-Minute Website & AI Readiness Check */
+.check-section { padding-top:0; scroll-margin-top:1rem; }
+.check-card { background:var(--surface); border:1px solid var(--line); border-top:4px solid var(--ember); border-radius:10px; padding:1.5rem 1.25rem 1.25rem; }
+.check-card > .eyebrow { margin-bottom:.4rem; }
+.check-progress { margin:1rem 0 1.25rem; }
+.check-progress-text { margin:0 0 .35rem; font-weight:700; color:var(--muted); font-size:.98rem; }
+.check-bar { height:.55rem; background:var(--surface2); border:1px solid var(--line); border-radius:999px; overflow:hidden; }
+.check-bar span { display:block; height:100%; width:20%; background:var(--accent); transition:width .2s ease; }
+.check-step fieldset, .check-lead fieldset { border:0; margin:0; padding:0; min-width:0; }
+.check-step legend { font-weight:800; font-size:1.25rem; line-height:1.3; padding:0; margin:0 0 .9rem; }
+.check-step legend:focus { outline:none; }
+.check-step legend:focus-visible { outline:3px solid var(--accent); outline-offset:3px; border-radius:4px; }
+.check-options { display:grid; gap:.6rem; }
+.check-option { display:flex; align-items:flex-start; gap:.75rem; min-height:3rem; padding:.75rem .9rem; background:var(--bg); border:2px solid var(--line); border-radius:10px; cursor:pointer; font-weight:600; }
+.check-option:hover { border-color:var(--accent); }
+.check-option input { flex:none; width:1.3rem; height:1.3rem; margin:.2rem 0 0; accent-color:var(--accent); }
+.check-option:has(input:checked) { border-color:var(--accent); background:var(--surface2); }
+.check-option:has(input:focus-visible) { outline:3px solid var(--accent); outline-offset:2px; }
+.check-option input:focus-visible { outline:2px solid var(--accent); outline-offset:2px; }
+.check-field { margin:1rem 0 0; }
+.check-field label, .check-confirm label { display:block; font-weight:700; margin-bottom:.3rem; }
+.check-field input, .check-confirm textarea { display:block; width:100%; font:inherit; color:var(--text); background:var(--bg); border:2px solid #8a7a6a; border-radius:8px; padding:.65rem .75rem; min-height:3rem; }
+.check-field input:focus-visible, .check-confirm textarea:focus-visible { outline:3px solid var(--accent); outline-offset:2px; border-color:var(--accent); }
+.check-field input[aria-invalid="true"] { border-color:#9f1239; }
+.check-hint { color:var(--muted); font-size:.95rem; margin:.4rem 0 0; }
+.check-error { margin:1rem 0 0; padding:.6rem .85rem; border-left:4px solid #9f1239; background:#fff1f2; color:#6b0f23; font-weight:700; border-radius:4px; }
+.check-nav { display:flex; flex-wrap:wrap; gap:.75rem; margin-top:1.25rem; }
+.check-nav .btn { font:inherit; font-weight:800; cursor:pointer; min-height:3rem; }
+.check-nav .btn[hidden] { display:none; }
+.js .check-step[hidden], .check-result[hidden], .check-confirm[hidden], .check-error[hidden], .check-field[hidden], #check-form[hidden] { display:none; }
+.check-readout { margin:0 0 1rem; }
+.check-readout dt { font-weight:800; color:var(--accent); margin:1rem 0 .25rem; font-size:1.1rem; }
+.check-readout dt:first-child { margin-top:0; }
+.check-readout dd { margin:0; }
+.check-lead { margin-top:1.5rem; padding-top:1.25rem; border-top:1px dashed #b3a595; }
+.check-confirm { margin-top:1.5rem; padding:1rem 1.1rem; background:var(--surface2); border:2px solid var(--ember); border-radius:10px; }
+.check-confirm textarea { resize:vertical; }
+#result-heading:focus, #confirm-heading:focus { outline:none; }
+#result-heading:focus-visible, #confirm-heading:focus-visible { outline:3px solid var(--accent); outline-offset:3px; border-radius:4px; }

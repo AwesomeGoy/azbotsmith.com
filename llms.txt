@@ -25,7 +25,7 @@ Every project starts with a free walk-through, in person or by email. Pricing is
 
 ## Pages
 
-- [Home](https://azbotsmith.com/): Overview of AZ Botsmith's AEO and WCAG website audits, recent work and free tools.
+- [Home](https://azbotsmith.com/): Overview of AZ Botsmith's AEO and WCAG website audits, recent work and free tools. It includes a free 2-Minute Website & AI Readiness Check: five quick questions that give a plain-English readout of a business's top priority and first step, based only on the answers given, with an option to request a free audit by email.
 - [Services](https://azbotsmith.com/services.html): AEO and WCAG accessibility checks, fixes and monitoring, plus websites, AI setup, AI assistants, staff training, research and the HVAC package.
 - [About](https://azbotsmith.com/about.html): Who runs AZ Botsmith and how it works: plain words, client approval first, and work set up in the client's own accounts.
 - [FAQ](https://azbotsmith.com/faq.html): Plain answers about approvals, accessibility limits, in-person visits, setup time, account ownership, call recordings, monitoring, HVAC companies and pricing.

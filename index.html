@@ -239,10 +239,155 @@
         </svg>
         <h1><span class="ember">AZ</span> Botsmith</h1>
         <p class="lede">AEO and WCAG website audits and fixes for businesses across Maricopa County, Arizona, with in-person visits in the East Valley (Mesa, Gilbert, Chandler, Tempe and Apache Junction).</p>
-        <div class="cta-row"><a class="btn" href="mailto:hello@azbotsmith.com?subject=Hello%20from%20azbotsmith.com">Get in touch</a></div>
+        <div class="cta-row"><a class="btn" href="#check">Take the 2-Minute Check</a><a class="btn alt" href="mailto:hello@azbotsmith.com?subject=Hello%20from%20azbotsmith.com">Get in touch</a></div>
         <p class="email-plain">Email: hello@azbotsmith.com &middot; Phone: <a href="tel:+14802704787" style="white-space:nowrap">(480) 270-4787</a></p>
       </div>
     </div>
+    <section id="check" class="check-section" aria-labelledby="check-title">
+      <div class="wrap narrow">
+        <div class="check-card">
+          <p class="eyebrow">Free &middot; about 2 minutes</p>
+          <h2 id="check-title">2-Minute Website &amp; AI Readiness Check</h2>
+          <p>Five quick questions for Mesa and East Valley businesses. You get a plain-English readout of your #1 priority and a sensible first step. It is based only on your answers: nothing is scanned automatically, and we never make up scores.</p>
+          <div id="check-app">
+            <form id="check-form" novalidate>
+              <div class="check-progress" id="check-progress-wrap">
+                <p class="check-progress-text" id="check-progress-text">Step 1 of 5</p>
+                <div class="check-bar" aria-hidden="true"><span id="check-bar-fill"></span></div>
+              </div>
+
+              <div class="check-step" data-step="1">
+                <fieldset>
+                  <legend tabindex="-1">What kind of business do you run?</legend>
+                  <div class="check-options">
+                    <label class="check-option"><input type="radio" name="business_type" value="Home &amp; field services (HVAC, plumbing, water hauling, trades)"> <span>Home &amp; field services (HVAC, plumbing, water hauling, trades)</span></label>
+                    <label class="check-option"><input type="radio" name="business_type" value="Local retail, food, or hospitality"> <span>Local retail, food, or hospitality</span></label>
+                    <label class="check-option"><input type="radio" name="business_type" value="Professional, medical, or legal office"> <span>Professional, medical, or legal office</span></label>
+                    <label class="check-option"><input type="radio" name="business_type" value="Nonprofit or community organization"> <span>Nonprofit or community organization</span></label>
+                    <label class="check-option"><input type="radio" name="business_type" value="Something else" id="biz-else"> <span>Something else</span></label>
+                  </div>
+                  <div class="check-field" id="biz-other-wrap">
+                    <label for="biz-other">Tell us what kind of business (optional)</label>
+                    <input type="text" id="biz-other" name="business_other" autocomplete="organization-title">
+                  </div>
+                </fieldset>
+              </div>
+
+              <div class="check-step" data-step="2">
+                <fieldset>
+                  <legend tabindex="-1">What is your biggest headache right now?</legend>
+                  <div class="check-options">
+                    <label class="check-option"><input type="radio" name="headache" value="Missed calls or slow lead follow-up"> <span>Missed calls or slow lead follow-up</span></label>
+                    <label class="check-option"><input type="radio" name="headache" value="Outdated or hard-to-find website"> <span>Outdated or hard-to-find website</span></label>
+                    <label class="check-option"><input type="radio" name="headache" value="ADA / WCAG accessibility risk"> <span>ADA / WCAG accessibility risk</span></label>
+                    <label class="check-option"><input type="radio" name="headache" value="Manual quotes, scheduling, or paperwork"> <span>Manual quotes, scheduling, or paperwork</span></label>
+                    <label class="check-option"><input type="radio" name="headache" value="Not sure, want an overall check"> <span>Not sure &mdash; want an overall check</span></label>
+                  </div>
+                </fieldset>
+              </div>
+
+              <div class="check-step" data-step="3">
+                <fieldset>
+                  <legend tabindex="-1">What is your current website?</legend>
+                  <div class="check-field">
+                    <label for="site-url">Your website address (optional)</label>
+                    <input type="text" id="site-url" name="website" inputmode="url" autocomplete="url" placeholder="yourbusiness.com" aria-describedby="site-url-hint">
+                    <p class="check-hint" id="site-url-hint">Leave this blank if you do not have a website yet.</p>
+                  </div>
+                  <div class="check-options">
+                    <label class="check-option"><input type="checkbox" id="no-site" name="no_website" value="Yes"> <span>I don&rsquo;t have a website yet</span></label>
+                  </div>
+                </fieldset>
+              </div>
+
+              <div class="check-step" data-step="4">
+                <fieldset>
+                  <legend tabindex="-1">How often do leads or calls slip through?</legend>
+                  <div class="check-options">
+                    <label class="check-option"><input type="radio" name="slips" value="Rarely (1-2 per week)"> <span>Rarely (1&ndash;2 per week)</span></label>
+                    <label class="check-option"><input type="radio" name="slips" value="Regularly (3-10 per week)"> <span>Regularly (3&ndash;10 per week)</span></label>
+                    <label class="check-option"><input type="radio" name="slips" value="Often (10+ per week)"> <span>Often (10+ per week)</span></label>
+                    <label class="check-option"><input type="radio" name="slips" value="Not sure"> <span>Not sure</span></label>
+                  </div>
+                </fieldset>
+              </div>
+
+              <div class="check-step" data-step="5">
+                <fieldset>
+                  <legend tabindex="-1">When would you want to tackle this?</legend>
+                  <div class="check-options">
+                    <label class="check-option"><input type="radio" name="timing" value="Right away"> <span>Right away</span></label>
+                    <label class="check-option"><input type="radio" name="timing" value="Next 1-3 months"> <span>Next 1&ndash;3 months</span></label>
+                    <label class="check-option"><input type="radio" name="timing" value="Just exploring"> <span>Just exploring</span></label>
+                  </div>
+                </fieldset>
+              </div>
+
+              <p class="check-error" id="check-error" hidden></p>
+              <div class="check-nav" id="check-nav">
+                <button type="button" class="btn alt" id="check-back">Back</button>
+                <button type="button" class="btn" id="check-next">Next</button>
+              </div>
+              <noscript><p class="check-hint">With JavaScript turned off, all five questions are shown at once. Answer them, then email your answers to <a href="mailto:hello@azbotsmith.com?subject=2-Minute%20Check">hello@azbotsmith.com</a> or call <a href="tel:+14802704787">(480) 270-4787</a>.</p></noscript>
+            </form>
+
+            <div class="check-result" id="check-result" hidden>
+              <h3 id="result-heading" tabindex="-1">Your readout</h3>
+              <dl class="check-readout">
+                <dt>#1 Priority</dt>
+                <dd id="result-priority"></dd>
+                <dt>Recommended first step</dt>
+                <dd id="result-step"></dd>
+              </dl>
+              <p id="result-extra"></p>
+              <p>See a real example: the same fictional Mesa HVAC company as a typical site (<a href="https://before.azbotsmith.com/">Before demo, WCAG 29 / AEO 25</a>) and rebuilt by AZ Botsmith (<a href="https://after.azbotsmith.com/">After demo, WCAG 100 / AEO 100</a>).</p>
+
+              <form class="check-lead" id="lead-form" novalidate>
+                <h3 id="lead-title">Send My Free Audit / Request a Call</h3>
+                <p>Your answers are included automatically. We reply by email or phone.</p>
+                <div class="check-field">
+                  <label for="lead-name">Your name</label>
+                  <input type="text" id="lead-name" name="name" autocomplete="name" required aria-required="true">
+                </div>
+                <div class="check-field">
+                  <label for="lead-email">Email</label>
+                  <input type="email" id="lead-email" name="email" autocomplete="email" required aria-required="true">
+                </div>
+                <div class="check-field">
+                  <label for="lead-phone">Phone (optional)</label>
+                  <input type="tel" id="lead-phone" name="phone" autocomplete="tel">
+                </div>
+                <label for="lead-business-type" class="visually-hidden">Business type (from your answers)</label>
+                <input type="hidden" id="lead-business-type" name="business_type">
+                <label for="lead-headache" class="visually-hidden">Biggest headache (from your answers)</label>
+                <input type="hidden" id="lead-headache" name="headache">
+                <label for="lead-website" class="visually-hidden">Website (from your answers)</label>
+                <input type="hidden" id="lead-website" name="website">
+                <label for="lead-slips" class="visually-hidden">How often leads slip through (from your answers)</label>
+                <input type="hidden" id="lead-slips" name="slips">
+                <label for="lead-timing" class="visually-hidden">Timing (from your answers)</label>
+                <input type="hidden" id="lead-timing" name="timing">
+                <p class="check-error" id="lead-error" hidden></p>
+                <div class="check-nav">
+                  <button type="submit" class="btn" id="lead-submit">Send My Free Audit</button>
+                  <button type="button" class="btn alt" id="check-restart">Start over</button>
+                </div>
+                <p class="check-hint">This opens your email app with your answers filled in, addressed to hello@azbotsmith.com. Nothing is sent until you press send.</p>
+              </form>
+
+              <div class="check-confirm" id="check-confirm" hidden>
+                <h3 id="confirm-heading" tabindex="-1">Almost done: press send in your email app</h3>
+                <p>Your email app should now be open with your request and answers filled in. If it did not open, copy the message below and email it to <a href="mailto:hello@azbotsmith.com">hello@azbotsmith.com</a>, or call <a href="tel:+14802704787">(480) 270-4787</a>.</p>
+                <label for="confirm-body">Your request, ready to copy</label>
+                <textarea id="confirm-body" rows="10" readonly></textarea>
+                <div class="check-nav"><button type="button" class="btn alt" id="check-restart-2">Start over</button></div>
+              </div>
+            </div>
+          </div>
+          <p class="visually-hidden" id="check-status" role="status" aria-live="polite"></p>
+        </div>
+      </div>
+    </section>
     <section class="band" aria-labelledby="demo">
       <div class="wrap">
         <h2 id="demo">Live Before &amp; After demo</h2>
@@ -381,5 +526,6 @@
     </div>
       <a class="to-top" href="#top" aria-label="Back to top"><span aria-hidden="true">&#11014;&#65039;</span></a>
   </footer>
+  <script src="check.js" defer></script>
 </body>
 </html>
