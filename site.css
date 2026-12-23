@@ -1,6 +1,6 @@
 /* AZ Botsmith: shared styles. Light theme, charcoal and ember. No scripts. */
 /* Light theme: white page, charcoal text, ember accents. --accent is a deep ember for text and focus on white (AA). */
-:root { --bg:#ffffff; --surface:#f7f3ee; --surface2:#efe8df; --text:#1c1a18; --muted:#4a4038; --ember:#ff8a3d; --spark:#ffb066; --accent:#9a3412; --accent-dark:#7c2d12; --line:#d6cabb; --ink:#1c1a18;
+:root { --bg:#f3ece2; --surface:#fbf8f3; --surface2:#ebe2d5; --text:#1c1a18; --muted:#4a4038; --ember:#ff8a3d; --spark:#ffb066; --accent:#9a3412; --accent-dark:#7c2d12; --line:#d6cabb; --ink:#1c1a18;
         --hdr-bg:#1c1a18; --hdr-text:#f3ece2; --hdr-surface:#262220; --hdr-line:#4a3a2e; }
 * { box-sizing: border-box; }
 html { -webkit-text-size-adjust:100%; }
@@ -60,7 +60,7 @@ section { padding:2.75rem 0; }
 
 /* hero */
 .hero { text-align:center; padding:2.25rem 0 3rem; }
-.scene { width:min(400px, 92vw); height:auto; display:block; margin:0 auto 1rem; }
+.scene { width:min(520px, 92vw); height:auto; display:block; margin:0 auto 1.25rem; }
 .hero h1 { font-size:clamp(2.4rem, 9vw, 4.2rem); margin:0 0 .75rem; letter-spacing:.02em; }
 .hero .lede { max-width:36rem; margin:0 auto 1.75rem; }
 .hero .cta-row { margin-top:0; }
