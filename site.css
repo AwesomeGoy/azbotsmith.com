@@ -60,8 +60,9 @@ section { padding:2.75rem 0; }
 
 /* hero */
 .hero { text-align:center; padding:2.25rem 0 3rem; }
-.scene { width:min(520px, 92vw); height:auto; display:block; margin:0 auto 1.25rem; }
-.hero h1 { font-size:clamp(2.4rem, 9vw, 4.2rem); margin:0 0 .75rem; letter-spacing:.02em; }
+.scene { width:min(520px, 100%); max-width:100%; height:auto; display:block; margin:0 auto 1.25rem; }
+.hero .eyebrow { margin-bottom:.55rem; }
+.hero h1 { font-size:clamp(1.7rem, 6.4vw, 3rem); margin:0 0 .75rem; letter-spacing:.01em; }
 .hero .lede { max-width:36rem; margin:0 auto 1.75rem; }
 .hero .cta-row { margin-top:0; }
 .cta-row { margin-top:1.5rem; display:flex; flex-wrap:wrap; gap:.8rem; justify-content:center; }

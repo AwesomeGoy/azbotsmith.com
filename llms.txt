@@ -1,8 +1,8 @@
 # AZ Botsmith
 
-> AZ Botsmith is a small shop in Mesa, Arizona, run by Donovan Williams. It does AEO (AI search visibility) and WCAG website accessibility audits and fixes for businesses across Maricopa County, Arizona, with in-person visits in the East Valley (Mesa, Gilbert, Chandler, Tempe and Apache Junction). It also builds websites, makes custom AI tools, and does fact-checked research.
+> AZ Botsmith is a small shop in Mesa, Arizona, run by Donovan Williams. It does AEO (AI search visibility) and WCAG website accessibility audits and fixes for businesses across Maricopa and Pinal counties, Arizona, with in-person visits in the East Valley (Mesa, Gilbert, Chandler, Tempe and Apache Junction). It also builds websites, makes custom AI tools, and does fact-checked research.
 
-Every project starts with a free walk-through, in person or by email. Pricing is shared after a free conversation about your needs.
+Every project starts with a free walk-through, in person in the East Valley or by email. Pricing is shared after a free conversation about your needs.
 
 ## Services
 
@@ -15,12 +15,12 @@ Every project starts with a free walk-through, in person or by email. Pricing is
 - AI Assistant for a Business: A phone, text or website assistant that answers common questions and captures leads. The business approves anything it sends out.
 - Staff AI Training Session: A hands-on session using a team's real work, plus a simple guide to what data goes where.
 - AI Research, Verified by a Human: Several AI tools gather information such as market research, competitor checks, permit and licensing lookups, and public records, then a local person checks every fact against original sources.
-- The East Valley HVAC Package, fully managed: For local heating and cooling companies across the East Valley. An AI phone line answers 24/7, sends emergencies to the on-call tech and books routine visits, and AZ Botsmith keeps the Google listing current and drafts review replies for approval.
+- The East Valley HVAC Package, fully managed: For local heating and cooling companies across the East Valley. An AI phone line answers 24/7, sends emergencies to the on-call tech and books routine visits, following rules the business sets. AZ Botsmith keeps the Google listing current and drafts review replies for approval. Callers reporting gas leaks, carbon monoxide, or burning smells are told to leave the building and call 911 or the gas company first. Those calls are then escalated to the on-call tech. AZ Botsmith does not guarantee that a person will always answer.
 
 ## Service area
 
 - Based in Mesa, Arizona.
-- AEO and WCAG website audits for businesses across Maricopa County, Arizona.
+- AEO and WCAG website audits for businesses across Maricopa and Pinal counties, Arizona.
 - In-person visits in the East Valley: Mesa, Gilbert, Chandler, Tempe and Apache Junction.
 
 ## Pages
@@ -42,6 +42,7 @@ Every project starts with a free walk-through, in person or by email. Pricing is
 - [Desert Sunlight Project](https://desertsunlightproject.org/): A public-records research umbrella bringing together verified buried-hazard maps and struck-down state law trackers under one primary-source method, where every entry links back to an opened official document.
 - [OffshoringSucks.com](https://offshoringsucks.com/): A public tracker of U.S. corporate layoffs, offshoring and foreign-worker filings, built from primary state WARN notices, SEC filings and Department of Labor records.
 - [Keep It Local USA](https://keepitlocalusa.org/): A directory of U.S.-based alternatives for customer support, banking, telecom and software, sharing the same primary-source company dataset so people can compare where their money goes.
+- TankerOps: A custom phone-friendly dispatch and operations web app built for a dairy milk-hauling tanker fleet, covering driver rosters, license and CDL physical expiration alerts, truck and tanker equipment tracking, and issue reporting.
 - [Water Haulers Near Me](https://waterhaulersnearme.com/): A free, plain-English directory of Arizona bulk water delivery haulers for cisterns, storage tanks, pools, job sites and ranches, now signing up its first haulers; every listing is confirmed by phone before it goes live.
 - Live Before & After demo: [Before demo](https://before.azbotsmith.com/) and [After demo](https://after.azbotsmith.com/) show the same fictional Mesa HVAC company, Sunburst Cooling & Heating (AZ Botsmith Demo), as a typical small-business site (WCAG 29/100, AEO 25/100) and rebuilt by AZ Botsmith (WCAG 100/100, AEO 100/100).
 
