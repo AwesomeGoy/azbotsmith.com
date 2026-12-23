@@ -25,21 +25,21 @@ Every project starts with a free walk-through, in person in the East Valley or b
 
 ## Pages
 
-- [Home](https://azbotsmith.com/): Overview of AZ Botsmith's AEO and WCAG website audits, recent work and free tools. It includes a free 2-Minute Website & AI Readiness Check: five quick questions that give a plain-English readout of a business's top priority and first step, based only on the answers given, with an option to request a free audit by email.
+- [Home](https://azbotsmith.com/): Overview of AZ Botsmith's AEO and WCAG website audits, things we've built and free tools. It includes a free 2-Minute Website & AI Readiness Check: five quick questions that give a plain-English readout of a business's top priority and first step, based only on the answers given, with an option to request a free audit by email.
 - [Services](https://azbotsmith.com/services.html): AEO and WCAG accessibility checks, fixes and monitoring, plus websites, AI setup, AI assistants, staff training, research and the HVAC package.
 - [About](https://azbotsmith.com/about.html): Who runs AZ Botsmith and how it works: plain words, client approval first, and work set up in the client's own accounts.
 - [FAQ](https://azbotsmith.com/faq.html): Plain answers about approvals, accessibility limits, in-person visits, setup time, account ownership, call recordings, monitoring, HVAC companies and pricing.
 - [Accessibility statement](https://azbotsmith.com/accessibility.html): The site's WCAG 2.1 Level AA goal, what has been tested, known limits, and how to report a problem.
 - [Contact](https://azbotsmith.com/contact.html): How to reach AZ Botsmith, what to include in a message, and where it works.
 
-## Recent work and free tools
+## Things we've built and free tools
 
 - [Dangerous Munitions Near Me](https://dangerousmunitionsnearme.com): A free, sourced public map of documented military, industrial, chemical, nuclear and historical environmental hazards, searchable by ZIP code, city or town.
 - [ZombieLaws.org](https://zombielaws.org/): A public record of state laws that courts struck down, blocked or held unconstitutional, across all 50 states.
 - [Buried Risk Reports](https://buriedriskreports.com/): A licensed data file of munitions and buried-hazard sites from U.S., Canadian and European public records.
 - [Window Watch](https://windowwatch.app/): An app that shows when a cruise line opens and closes booking for excursions, dining, spa and shows.
 - [Website Hygiene Scanner](https://github.com/azbotsmith/hygiene-scanner): A free, open-source Python command-line tool on GitHub that checks any webpage for WCAG accessibility basics and AEO machine-readability.
-- [Desert Sunlight Project](https://desertsunlightproject.org/): A public-records research umbrella bringing together verified buried-hazard maps and struck-down state law trackers under one primary-source method, where every entry links back to an opened official document.
+- [Desert Sunlight Project](https://desertsunlightproject.org/): A public-records research umbrella bringing together buried-hazard maps and struck-down state law trackers under one primary-source method: public-records maps and trackers, each entry linked to an official government document with its verification status clearly labeled.
 - [OffshoringSucks.com](https://offshoringsucks.com/): A public tracker of U.S. corporate layoffs, offshoring and foreign-worker filings, built from primary state WARN notices, SEC filings and Department of Labor records.
 - [Keep It Local USA](https://keepitlocalusa.org/): A directory of U.S.-based alternatives for customer support, banking, telecom and software, sharing the same primary-source company dataset so people can compare where their money goes.
 - TankerOps: A custom phone-friendly dispatch and operations web app built for a dairy milk-hauling tanker fleet, covering driver rosters, license and CDL physical expiration alerts, truck and tanker equipment tracking, and issue reporting.
