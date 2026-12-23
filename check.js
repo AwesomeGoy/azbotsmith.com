@@ -1,4 +1,4 @@
-/* AZ Botsmith: 2-Minute Website & AI Readiness Check. No external services. */
+/* AZ Botsmith: 2-Minute Website & AI Readiness Check. Lead requests go to Formspree (formspree.io/f/mljnopqg). */
 (function () {
   "use strict";
   var form = document.getElementById("check-form");
@@ -19,7 +19,12 @@
   var siteUrl = document.getElementById("site-url");
   var noSite = document.getElementById("no-site");
   var leadForm = document.getElementById("lead-form");
+  var submitBtn = document.getElementById("lead-submit");
+  var submitLabel = submitBtn.textContent;
+  var sendError = document.getElementById("lead-send-error");
+  var endpoint = "https://formspree.io/f/mljnopqg";
   var answers = null;
+  var sending = false;
 
   function announce(msg) { status.textContent = ""; window.setTimeout(function () { status.textContent = msg; }, 50); }
   function legendOf(i) { return steps[i].querySelector("legend"); }
@@ -50,7 +55,7 @@
   }
 
   function validate(i) {
-    var names = ["business_type", "headache", null, "slips", "timing"];
+    var names = ["business_type", "biggest_headache", null, "lead_volume", "timing"];
     if (names[i]) {
       if (!checked(names[i])) {
         err.textContent = "Please choose one answer to continue.";
@@ -78,11 +83,11 @@
     var none = noSite.checked;
     return {
       business_type: biz,
-      headache: checked("headache"),
+      headache: checked("biggest_headache"),
       website: none ? "No website yet" : (cleanUrl(siteUrl.value) || "Not given"),
       hasSite: !none && !!siteUrl.value.trim(),
       noSite: none,
-      slips: checked("slips"),
+      slips: checked("lead_volume"),
       timing: checked("timing")
     };
   }
@@ -127,12 +132,43 @@
     return { priority: p, step: s.replace(/\s+$/, ""), extra: extra.join(" ") };
   }
 
+  // With JavaScript on, the answer fields kept for a no-JavaScript submit are switched off,
+  // and the request is built from the collected answers with clean field names instead.
+  Array.prototype.forEach.call(leadForm.querySelectorAll("[data-js-answer]"), function (el) { el.disabled = true; });
+
   function fillHidden(a) {
     document.getElementById("lead-business-type").value = a.business_type;
     document.getElementById("lead-headache").value = a.headache;
     document.getElementById("lead-website").value = a.website;
     document.getElementById("lead-slips").value = a.slips;
     document.getElementById("lead-timing").value = a.timing;
+    var r = readout(a);
+    document.getElementById("lead-priority").value = r.priority + (r.extra ? " " + r.extra : "");
+  }
+
+  function mailtoFor(name, email) {
+    var a = answers || collect();
+    var lines = [
+      "Hello AZ Botsmith,", "",
+      "Please send my free audit / contact me.", "",
+      "Name: " + name, "Email: " + email,
+      "Phone: " + (document.getElementById("lead-phone").value.trim() || "Not given"), "",
+      "My 2-Minute Check answers:",
+      "Business type: " + a.business_type,
+      "Biggest headache: " + a.headache,
+      "Website: " + a.website,
+      "Leads or calls slipping through: " + a.slips,
+      "Timing: " + a.timing,
+      "", "Thank you."
+    ];
+    return "mailto:hello@azbotsmith.com?subject=" + encodeURIComponent("2-Minute Check: free audit request from " + name) + "&body=" + encodeURIComponent(lines.join("\n"));
+  }
+
+  function setSending(on) {
+    sending = on;
+    submitBtn.disabled = on;
+    submitBtn.textContent = on ? "Sending..." : submitLabel;
+    if (on) leadForm.setAttribute("aria-busy", "true"); else leadForm.removeAttribute("aria-busy");
   }
 
   function showResult() {
@@ -178,6 +214,8 @@
     leadForm.reset();
     leadForm.hidden = false;
     document.getElementById("check-confirm").hidden = true;
+    sendError.hidden = true;
+    setSending(false);
     ["lead-name", "lead-email"].forEach(function (id) { document.getElementById(id).removeAttribute("aria-invalid"); });
     document.getElementById("lead-error").hidden = true;
     result.hidden = true;
@@ -191,9 +229,9 @@
 
   leadForm.addEventListener("submit", function (e) {
     e.preventDefault();
+    if (sending) return;
     var name = document.getElementById("lead-name");
     var email = document.getElementById("lead-email");
-    var phone = document.getElementById("lead-phone");
     var lerr = document.getElementById("lead-error");
     var bad = null, msg = "";
     name.removeAttribute("aria-invalid"); email.removeAttribute("aria-invalid");
@@ -207,34 +245,53 @@
       return;
     }
     lerr.hidden = true;
+    sendError.hidden = true;
     var a = answers || collect();
-    var lines = [
-      "Hello AZ Botsmith,",
-      "",
-      "Please send my free audit / contact me.",
-      "",
-      "Name: " + name.value.trim(),
-      "Email: " + email.value.trim(),
-      "Phone: " + (phone.value.trim() || "Not given"),
-      "",
-      "My 2-Minute Check answers:",
-      "Business type: " + a.business_type,
-      "Biggest headache: " + a.headache,
-      "Website: " + a.website,
-      "Leads or calls slipping through: " + a.slips,
-      "Timing: " + a.timing,
-      "",
-      "Thank you."
-    ];
-    var body = lines.join("\n");
-    var subject = "2-Minute Check: free audit request from " + name.value.trim();
-    document.getElementById("confirm-body").value = "To: hello@azbotsmith.com\nSubject: " + subject + "\n\n" + body;
-    leadForm.hidden = true;
-    var confirm = document.getElementById("check-confirm");
-    confirm.hidden = false;
-    document.getElementById("confirm-heading").focus();
-    announce("Almost done. Press send in your email app to send your request to hello at azbotsmith dot com.");
-    window.location.href = "mailto:hello@azbotsmith.com?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(body);
+    fillHidden(a);
+    var nm = name.value.trim(), em = email.value.trim();
+    document.getElementById("lead-subject").value = "2-Minute Check: free audit request from " + nm;
+    document.getElementById("lead-replyto").value = em;
+    var data = new FormData();
+    data.append("name", nm);
+    data.append("email", em);
+    data.append("phone", document.getElementById("lead-phone").value.trim());
+    data.append("business_type", a.business_type);
+    data.append("biggest_headache", a.headache);
+    data.append("website", a.website);
+    data.append("lead_volume", a.slips);
+    data.append("timing", a.timing);
+    data.append("priority_summary", document.getElementById("lead-priority").value);
+    data.append("_subject", document.getElementById("lead-subject").value);
+    data.append("_replyto", em);
+    var gotcha = document.getElementById("lead-gotcha").value;
+    if (gotcha) data.append("_gotcha", gotcha);
+    setSending(true);
+    announce("Sending your request.");
+    fetch(endpoint, { method: "POST", body: data, headers: { "Accept": "application/json" } })
+      .then(function (res) {
+        if (!res.ok) throw new Error("Formspree responded " + res.status);
+        setSending(false);
+        leadForm.hidden = true;
+        var confirm = document.getElementById("check-confirm");
+        var text = "Sent! We\u2019ll review your answers and follow up at " + em + ".";
+        document.getElementById("confirm-text").textContent = text;
+        confirm.hidden = false;
+        document.getElementById("confirm-heading").focus();
+        announce(text);
+      })
+      .catch(function () {
+        setSending(false);
+        document.getElementById("lead-mailto").href = mailtoFor(nm, em);
+        sendError.hidden = false;
+        announce("Sorry, your request could not be sent. Please try again, or email hello at azbotsmith dot com or call 480-270-4787.");
+        document.getElementById("lead-retry").focus();
+      });
+  });
+
+  document.getElementById("lead-retry").addEventListener("click", function () {
+    sendError.hidden = true;
+    if (typeof leadForm.requestSubmit === "function") leadForm.requestSubmit(submitBtn);
+    else submitBtn.click();
   });
 
   updateOther();

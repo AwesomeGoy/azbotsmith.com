@@ -195,3 +195,20 @@ body#top:focus { outline:none; }
 .check-confirm textarea { resize:vertical; }
 #result-heading:focus, #confirm-heading:focus { outline:none; }
 #result-heading:focus-visible, #confirm-heading:focus-visible { outline:3px solid var(--accent); outline-offset:3px; border-radius:4px; }
+.check-nav .btn[disabled] { opacity:.7; cursor:progress; }
+.check-lead[hidden] { display:none; }
+.check-hp { position:absolute; left:-10000px; width:1px; height:1px; overflow:hidden; }
+.check-send-error { margin-top:1rem; }
+.check-send-error p { margin:0; }
+.check-send-error .check-send-actions { display:flex; flex-wrap:wrap; align-items:center; gap:.6rem 1rem; margin-top:.75rem; }
+.check-send-actions .btn { font:inherit; font-weight:800; cursor:pointer; min-height:3rem; padding:.55rem 1.1rem; }
+.check-send-error a { color:#6b0f23; }
+/* No JavaScript: show the request form under the questions so it can post to Formspree directly. */
+html:not(.js) #check-result[hidden] { display:block; }
+html:not(.js) #check-result > h3, html:not(.js) #check-result > .check-readout, html:not(.js) #check-result > p, html:not(.js) #check-restart, html:not(.js) #check-confirm { display:none; }
+html:not(.js) .check-lead { margin-top:1.25rem; }
+/* Keep the back-to-top button clear of the right edge of the check's answer boxes and fields on phones. */
+@media (max-width:30rem) { .check-card { padding-right:2.75rem; } }
+.crew-photo { margin:1.5rem 0 0; }
+.crew-photo img { display:block; width:100%; max-width:100%; height:auto; border-radius:12px; border:1px solid var(--line); box-shadow:0 4px 18px rgba(0,0,0,.12); }
+.crew-photo figcaption { margin-top:.6rem; color:var(--muted); font-size:.95rem; }

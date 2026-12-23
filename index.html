@@ -260,15 +260,15 @@
                 <fieldset>
                   <legend tabindex="-1">What kind of business do you run?</legend>
                   <div class="check-options">
-                    <label class="check-option"><input type="radio" name="business_type" value="Home &amp; field services (HVAC, plumbing, water hauling, trades)"> <span>Home &amp; field services (HVAC, plumbing, water hauling, trades)</span></label>
-                    <label class="check-option"><input type="radio" name="business_type" value="Local retail, food, or hospitality"> <span>Local retail, food, or hospitality</span></label>
-                    <label class="check-option"><input type="radio" name="business_type" value="Professional, medical, or legal office"> <span>Professional, medical, or legal office</span></label>
-                    <label class="check-option"><input type="radio" name="business_type" value="Nonprofit or community organization"> <span>Nonprofit or community organization</span></label>
-                    <label class="check-option"><input type="radio" name="business_type" value="Something else" id="biz-else"> <span>Something else</span></label>
+                    <label class="check-option"><input type="radio" name="business_type" value="Home &amp; field services (HVAC, plumbing, water hauling, trades)" form="lead-form"> <span>Home &amp; field services (HVAC, plumbing, water hauling, trades)</span></label>
+                    <label class="check-option"><input type="radio" name="business_type" value="Local retail, food, or hospitality" form="lead-form"> <span>Local retail, food, or hospitality</span></label>
+                    <label class="check-option"><input type="radio" name="business_type" value="Professional, medical, or legal office" form="lead-form"> <span>Professional, medical, or legal office</span></label>
+                    <label class="check-option"><input type="radio" name="business_type" value="Nonprofit or community organization" form="lead-form"> <span>Nonprofit or community organization</span></label>
+                    <label class="check-option"><input type="radio" name="business_type" value="Something else" id="biz-else" form="lead-form"> <span>Something else</span></label>
                   </div>
                   <div class="check-field" id="biz-other-wrap">
                     <label for="biz-other">Tell us what kind of business (optional)</label>
-                    <input type="text" id="biz-other" name="business_other" autocomplete="organization-title">
+                    <input type="text" id="biz-other" name="business_other" autocomplete="organization-title" form="lead-form">
                   </div>
                 </fieldset>
               </div>
@@ -277,11 +277,11 @@
                 <fieldset>
                   <legend tabindex="-1">What is your biggest headache right now?</legend>
                   <div class="check-options">
-                    <label class="check-option"><input type="radio" name="headache" value="Missed calls or slow lead follow-up"> <span>Missed calls or slow lead follow-up</span></label>
-                    <label class="check-option"><input type="radio" name="headache" value="Outdated or hard-to-find website"> <span>Outdated or hard-to-find website</span></label>
-                    <label class="check-option"><input type="radio" name="headache" value="ADA / WCAG accessibility risk"> <span>ADA / WCAG accessibility risk</span></label>
-                    <label class="check-option"><input type="radio" name="headache" value="Manual quotes, scheduling, or paperwork"> <span>Manual quotes, scheduling, or paperwork</span></label>
-                    <label class="check-option"><input type="radio" name="headache" value="Not sure, want an overall check"> <span>Not sure &mdash; want an overall check</span></label>
+                    <label class="check-option"><input type="radio" name="biggest_headache" value="Missed calls or slow lead follow-up" form="lead-form"> <span>Missed calls or slow lead follow-up</span></label>
+                    <label class="check-option"><input type="radio" name="biggest_headache" value="Outdated or hard-to-find website" form="lead-form"> <span>Outdated or hard-to-find website</span></label>
+                    <label class="check-option"><input type="radio" name="biggest_headache" value="ADA / WCAG accessibility risk" form="lead-form"> <span>ADA / WCAG accessibility risk</span></label>
+                    <label class="check-option"><input type="radio" name="biggest_headache" value="Manual quotes, scheduling, or paperwork" form="lead-form"> <span>Manual quotes, scheduling, or paperwork</span></label>
+                    <label class="check-option"><input type="radio" name="biggest_headache" value="Not sure, want an overall check" form="lead-form"> <span>Not sure &mdash; want an overall check</span></label>
                   </div>
                 </fieldset>
               </div>
@@ -291,11 +291,11 @@
                   <legend tabindex="-1">What is your current website?</legend>
                   <div class="check-field">
                     <label for="site-url">Your website address (optional)</label>
-                    <input type="text" id="site-url" name="website" inputmode="url" autocomplete="url" placeholder="yourbusiness.com" aria-describedby="site-url-hint">
+                    <input type="text" id="site-url" name="website" inputmode="url" autocomplete="url" placeholder="yourbusiness.com" aria-describedby="site-url-hint" form="lead-form">
                     <p class="check-hint" id="site-url-hint">Leave this blank if you do not have a website yet.</p>
                   </div>
                   <div class="check-options">
-                    <label class="check-option"><input type="checkbox" id="no-site" name="no_website" value="Yes"> <span>I don&rsquo;t have a website yet</span></label>
+                    <label class="check-option"><input type="checkbox" id="no-site" name="no_website" value="Yes" form="lead-form"> <span>I don&rsquo;t have a website yet</span></label>
                   </div>
                 </fieldset>
               </div>
@@ -304,10 +304,10 @@
                 <fieldset>
                   <legend tabindex="-1">How often do leads or calls slip through?</legend>
                   <div class="check-options">
-                    <label class="check-option"><input type="radio" name="slips" value="Rarely (1-2 per week)"> <span>Rarely (1&ndash;2 per week)</span></label>
-                    <label class="check-option"><input type="radio" name="slips" value="Regularly (3-10 per week)"> <span>Regularly (3&ndash;10 per week)</span></label>
-                    <label class="check-option"><input type="radio" name="slips" value="Often (10+ per week)"> <span>Often (10+ per week)</span></label>
-                    <label class="check-option"><input type="radio" name="slips" value="Not sure"> <span>Not sure</span></label>
+                    <label class="check-option"><input type="radio" name="lead_volume" value="Rarely (1-2 per week)" form="lead-form"> <span>Rarely (1&ndash;2 per week)</span></label>
+                    <label class="check-option"><input type="radio" name="lead_volume" value="Regularly (3-10 per week)" form="lead-form"> <span>Regularly (3&ndash;10 per week)</span></label>
+                    <label class="check-option"><input type="radio" name="lead_volume" value="Often (10+ per week)" form="lead-form"> <span>Often (10+ per week)</span></label>
+                    <label class="check-option"><input type="radio" name="lead_volume" value="Not sure" form="lead-form"> <span>Not sure</span></label>
                   </div>
                 </fieldset>
               </div>
@@ -316,9 +316,9 @@
                 <fieldset>
                   <legend tabindex="-1">When would you want to tackle this?</legend>
                   <div class="check-options">
-                    <label class="check-option"><input type="radio" name="timing" value="Right away"> <span>Right away</span></label>
-                    <label class="check-option"><input type="radio" name="timing" value="Next 1-3 months"> <span>Next 1&ndash;3 months</span></label>
-                    <label class="check-option"><input type="radio" name="timing" value="Just exploring"> <span>Just exploring</span></label>
+                    <label class="check-option"><input type="radio" name="timing" value="Right away" form="lead-form"> <span>Right away</span></label>
+                    <label class="check-option"><input type="radio" name="timing" value="Next 1-3 months" form="lead-form"> <span>Next 1&ndash;3 months</span></label>
+                    <label class="check-option"><input type="radio" name="timing" value="Just exploring" form="lead-form"> <span>Just exploring</span></label>
                   </div>
                 </fieldset>
               </div>
@@ -328,7 +328,7 @@
                 <button type="button" class="btn alt" id="check-back">Back</button>
                 <button type="button" class="btn" id="check-next">Next</button>
               </div>
-              <noscript><p class="check-hint">With JavaScript turned off, all five questions are shown at once. Answer them, then email your answers to <a href="mailto:hello@azbotsmith.com?subject=2-Minute%20Check">hello@azbotsmith.com</a> or call <a href="tel:+14802704787">(480) 270-4787</a>.</p></noscript>
+              <noscript><p class="check-hint">With JavaScript turned off, all five questions are shown at once. Answer them, fill in your name and email in the request form below, and press &ldquo;Send My Free Audit&rdquo;. You can also email <a href="mailto:hello@azbotsmith.com?subject=2-Minute%20Check">hello@azbotsmith.com</a> or call <a href="tel:+14802704787">(480) 270-4787</a>.</p></noscript>
             </form>
 
             <div class="check-result" id="check-result" hidden>
@@ -342,7 +342,7 @@
               <p id="result-extra"></p>
               <p>See a real example: the same fictional Mesa HVAC company as a typical site (<a href="https://before.azbotsmith.com/">Before demo, WCAG 29 / AEO 25</a>) and rebuilt by AZ Botsmith (<a href="https://after.azbotsmith.com/">After demo, WCAG 100 / AEO 100</a>).</p>
 
-              <form class="check-lead" id="lead-form" novalidate>
+              <form class="check-lead" id="lead-form" action="https://formspree.io/f/mljnopqg" method="POST" novalidate>
                 <h3 id="lead-title">Send My Free Audit / Request a Call</h3>
                 <p>Your answers are included automatically. We reply by email or phone.</p>
                 <div class="check-field">
@@ -358,28 +358,37 @@
                   <input type="tel" id="lead-phone" name="phone" autocomplete="tel">
                 </div>
                 <label for="lead-business-type" class="visually-hidden">Business type (from your answers)</label>
-                <input type="hidden" id="lead-business-type" name="business_type">
+                <input type="hidden" id="lead-business-type" data-js-answer disabled name="business_type">
                 <label for="lead-headache" class="visually-hidden">Biggest headache (from your answers)</label>
-                <input type="hidden" id="lead-headache" name="headache">
+                <input type="hidden" id="lead-headache" data-js-answer disabled name="biggest_headache">
                 <label for="lead-website" class="visually-hidden">Website (from your answers)</label>
-                <input type="hidden" id="lead-website" name="website">
+                <input type="hidden" id="lead-website" data-js-answer disabled name="website">
                 <label for="lead-slips" class="visually-hidden">How often leads slip through (from your answers)</label>
-                <input type="hidden" id="lead-slips" name="slips">
+                <input type="hidden" id="lead-slips" data-js-answer disabled name="lead_volume">
                 <label for="lead-timing" class="visually-hidden">Timing (from your answers)</label>
-                <input type="hidden" id="lead-timing" name="timing">
+                <input type="hidden" id="lead-timing" data-js-answer disabled name="timing">
+                <label for="lead-priority" class="visually-hidden">Number 1 priority (from your readout)</label>
+                <input type="hidden" id="lead-priority" data-js-answer disabled name="priority_summary">
+                <label for="lead-subject" class="visually-hidden">Email subject line</label>
+                <input type="hidden" id="lead-subject" name="_subject" value="2-Minute Check: free audit request">
+                <label for="lead-replyto" class="visually-hidden">Reply-to email address</label>
+                <input type="hidden" id="lead-replyto" name="_replyto">
+                <div class="check-hp" aria-hidden="true"><label for="lead-gotcha">Leave this field empty</label><input type="text" id="lead-gotcha" name="_gotcha" tabindex="-1" autocomplete="off"></div>
                 <p class="check-error" id="lead-error" hidden></p>
                 <div class="check-nav">
                   <button type="submit" class="btn" id="lead-submit">Send My Free Audit</button>
                   <button type="button" class="btn alt" id="check-restart">Start over</button>
                 </div>
-                <p class="check-hint">This opens your email app with your answers filled in, addressed to hello@azbotsmith.com. Nothing is sent until you press send.</p>
+                <p class="check-hint">Your request and answers go straight to AZ Botsmith. We only use your details to reply to you.</p>
+                <div class="check-error check-send-error" id="lead-send-error" role="alert" hidden>
+                  <p id="lead-send-error-text">Sorry, your request could not be sent. Please try again, or email <a href="mailto:hello@azbotsmith.com">hello@azbotsmith.com</a> or call <a href="tel:+14802704787">(480) 270-4787</a>.</p>
+                  <p class="check-send-actions"><button type="button" class="btn alt" id="lead-retry">Try again</button> <a id="lead-mailto" href="mailto:hello@azbotsmith.com?subject=2-Minute%20Check%3A%20free%20audit%20request">Email your request instead</a></p>
+                </div>
               </form>
 
               <div class="check-confirm" id="check-confirm" hidden>
-                <h3 id="confirm-heading" tabindex="-1">Almost done: press send in your email app</h3>
-                <p>Your email app should now be open with your request and answers filled in. If it did not open, copy the message below and email it to <a href="mailto:hello@azbotsmith.com">hello@azbotsmith.com</a>, or call <a href="tel:+14802704787">(480) 270-4787</a>.</p>
-                <label for="confirm-body">Your request, ready to copy</label>
-                <textarea id="confirm-body" rows="10" readonly></textarea>
+                <h3 id="confirm-heading" tabindex="-1">Request sent</h3>
+                <p id="confirm-text">Sent! We&rsquo;ll review your answers and follow up at your email address.</p>
                 <div class="check-nav"><button type="button" class="btn alt" id="check-restart-2">Start over</button></div>
               </div>
             </div>
