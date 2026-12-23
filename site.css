@@ -215,3 +215,19 @@ html:not(.js) .check-lead { margin-top:1.25rem; }
 .crew-photo figcaption { margin-top:.6rem; color:var(--muted); font-size:.95rem; }
 /* Website preview thumbnails on linked-site cards */
 .site-preview { width: 100%; height: auto; aspect-ratio: 16 / 10; object-fit: cover; object-position: top; border-radius: 8px; border: 1px solid rgba(26,23,20,.12); display: block; margin-bottom: 12px; background: var(--surface2); }
+
+/* Contact form */
+.contact-form { margin-top:1rem; }
+.contact-field { margin:0 0 1.1rem; }
+.contact-field label { display:block; font-weight:700; margin-bottom:.3rem; }
+.contact-field .req, .contact-field .opt { font-weight:400; color:var(--muted); font-size:.95rem; }
+.contact-field input, .contact-field textarea { display:block; width:100%; font:inherit; color:var(--text); background:var(--bg); border:2px solid #8a7a6a; border-radius:8px; padding:.65rem .75rem; min-height:3rem; }
+.contact-field textarea { resize:vertical; }
+.contact-field input:focus-visible, .contact-field textarea:focus-visible { outline:3px solid var(--accent); outline-offset:2px; border-color:var(--accent); }
+.contact-form .btn { font:inherit; font-weight:800; cursor:pointer; min-height:3rem; }
+.contact-form .btn[disabled] { opacity:.7; cursor:progress; }
+.contact-form[hidden], .contact-error[hidden], .contact-confirm[hidden] { display:none; }
+.contact-error { margin:1rem 0 0; padding:.6rem .85rem; border-left:4px solid #9f1239; background:#fff1f2; color:#6b0f23; font-weight:700; border-radius:4px; }
+.contact-confirm { margin-top:1rem; padding:1rem 1.1rem; background:var(--surface2); border:2px solid var(--ember); border-radius:10px; }
+.contact-confirm:focus { outline:3px solid var(--accent); outline-offset:2px; }
+.contact-confirm p:last-child { margin-bottom:0; }
