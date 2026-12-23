@@ -38,7 +38,7 @@ Every project starts with a free walk-through, in person in the East Valley or b
 - [ZombieLaws.org](https://zombielaws.org/): A public record of state laws that courts struck down, blocked or held unconstitutional, across all 50 states.
 - [Buried Risk Reports](https://buriedriskreports.com/): A licensed data file of munitions and buried-hazard sites from U.S., Canadian and European public records.
 - [Window Watch](https://windowwatch.app/): An app that shows when a cruise line opens and closes booking for excursions, dining, spa and shows.
-- [Website Hygiene Scanner](https://github.com/AwesomeGoy/hygiene-scanner): A free, open-source Python command-line tool on GitHub that checks any webpage for WCAG accessibility basics and AEO machine-readability.
+- [Website Hygiene Scanner](https://github.com/azbotsmith/hygiene-scanner): A free, open-source Python command-line tool on GitHub that checks any webpage for WCAG accessibility basics and AEO machine-readability.
 - [Desert Sunlight Project](https://desertsunlightproject.org/): A public-records research umbrella bringing together verified buried-hazard maps and struck-down state law trackers under one primary-source method, where every entry links back to an opened official document.
 - [OffshoringSucks.com](https://offshoringsucks.com/): A public tracker of U.S. corporate layoffs, offshoring and foreign-worker filings, built from primary state WARN notices, SEC filings and Department of Labor records.
 - [Keep It Local USA](https://keepitlocalusa.org/): A directory of U.S.-based alternatives for customer support, banking, telecom and software, sharing the same primary-source company dataset so people can compare where their money goes.

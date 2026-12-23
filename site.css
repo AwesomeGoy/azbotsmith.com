@@ -213,3 +213,5 @@ html:not(.js) .check-lead { margin-top:1.25rem; }
 .crew-photo { margin:1.5rem 0 0; }
 .crew-photo img { display:block; width:100%; max-width:100%; height:auto; border-radius:12px; border:1px solid var(--line); box-shadow:0 4px 18px rgba(0,0,0,.12); }
 .crew-photo figcaption { margin-top:.6rem; color:var(--muted); font-size:.95rem; }
+/* Website preview thumbnails on linked-site cards */
+.site-preview { width: 100%; height: auto; aspect-ratio: 16 / 10; object-fit: cover; object-position: top; border-radius: 8px; border: 1px solid rgba(26,23,20,.12); display: block; margin-bottom: 12px; background: var(--surface2); }
